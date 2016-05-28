@@ -68,8 +68,8 @@ The source code will be compiled, and the tests will run. From here, you can see
 
 The last thing you should do before submitting a pull request is ensure that all of the available endpoints work correctly. These can be tested in multiple ways, depending on your preference. These are described in detail in the following links.
 
-- [HTTPie]
-- [cURL]
-- [Postman]
+- [HTTPie](https://github.com/RohanNagar/thunder/wiki/Testing-with-HTTPie)
+- [cURL](https://github.com/RohanNagar/thunder/wiki/Testing-with-cURL)
+- [Postman](https://github.com/RohanNagar/thunder/wiki/Testing-with-Postman)
 
 Additionally, we hope to have a script written soon that will automate this step.
