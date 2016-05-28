@@ -59,7 +59,7 @@ When you have made sure all of your code is covered by unit tests, run the tests
 To run the tests, navigate to the thunder directory on the command line and execute the following command.
 
 ```bash
-$ man clean test
+$ mvn clean test
 ```
 
 The source code will be compiled, and the tests will run. From here, you can see if all the tests pass or not. If you have failures, investigate the tests that failed and determine why. It may be that you wrote tests incorrectly, your code affected existing code and those test cases need to be modified, or your code has incorrectly modified the intended behavior. Determine which of these cases apply, and change your code accordingly.
