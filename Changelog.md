@@ -4,6 +4,7 @@
 * Upgrade Dropwizard to 1.0.6
 * Upgrade Guava to 21.0
 * Upgrade Jackson to 2.7.8
+* Moved DynamoDB users table name to configuration file
 * Improved endpoint testing
 
 ## Release
