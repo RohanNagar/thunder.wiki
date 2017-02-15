@@ -1,0 +1,36 @@
+## Upcoming
+
+### v0.5.0
+* Upgrade Dropwizard to 1.0.0
+* Improved endpoint testing
+
+## Release
+
+_No release versions available yet._
+
+## Pre-Release
+
+### v0.4.1
+* Fix bug where when DynamoDB was down, the response returned would be an Internal Server Error
+* Improve Client unit tests
+
+### v0.4.0
+* Upgrade Dropwizard to 0.9.2
+* Upgrade AWS DynamoDB SDK to 1.10.68
+* Upgrade Guava to 19.0
+* Introduce HeaderParam for user's password for improved security
+* Corresponding updates to client to include the password in method calls
+* Improved testing
+* Better documentation
+
+### v0.3.0
+* Refactored StormUser to PilotUser in light of project change
+
+### v0.2.0
+* Added an ID field to objects in database
+* Added authentication to all endpoints
+* Added a healthcheck to determine if DynamoDB is available
+* Included Dropwizard metrics to count endpoint requests
+
+### v0.1.0
+* Initial pre-release
