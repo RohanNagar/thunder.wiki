@@ -1,7 +1,9 @@
 ## Upcoming
 
 ### v0.5.0
-* Upgrade Dropwizard to 1.0.0
+* Upgrade Dropwizard to 1.0.6
+* Upgrade Guava to 21.0
+* Upgrade Jackson to 2.7.8
 * Improved endpoint testing
 
 ## Release
