@@ -5,7 +5,9 @@
 * Upgrade Guava to 21.0
 * Upgrade Jackson to 2.7.8
 * Moved DynamoDB users table name to configuration file
+* Replaced the `username` PilotUser field with an `email` field
 * Improved endpoint testing
+* Updated documentation
 
 ## Release
 
