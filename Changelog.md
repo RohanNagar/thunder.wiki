@@ -1,11 +1,12 @@
 ## Upcoming
 
 ### v0.5.0
-* Upgrade Dropwizard to 1.0.6
-* Upgrade Guava to 21.0
-* Upgrade Jackson to 2.7.8
-* Moved DynamoDB users table name to configuration file
+* Upgraded Dropwizard to 1.0.6
+* Upgraded Guava to 21.0
+* Upgraded Jackson to 2.7.8
+* Moved DynamoDB table name to configuration file
 * Replaced the `username` PilotUser field with an `email` field
+* Improved unit testing
 * Improved endpoint testing
 * Updated documentation
 
