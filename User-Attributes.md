@@ -1,7 +1,7 @@
 Each user stored and retrieved by Thunder will have the following attributes.
 
 ## Exposed Attributes
-- `username` The username for the user, represented as a string. This is always required, as it is the unique identifier for a user.
+- `email` The email for the user, represented as a string. This is always required, as it is the unique identifier for a user.
 
 - `password` The user's password as a string. This is always required, and will always be passed around as a hashed version of the actual password. The only time the password should be plain text is when the user types it in right before it gets hashed.
 
