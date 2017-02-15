@@ -66,10 +66,16 @@ The source code will be compiled, and the tests will run. From here, you can see
 
 ### 3. Test the Endpoints
 
-The last thing you should do before submitting a pull request is ensure that all of the available endpoints work correctly. These can be tested in multiple ways, depending on your preference. These are described in detail in the following links.
+The last thing you should do before submitting a pull request is ensure that all of the available endpoints work correctly. These can be tested a few ways, depending on your preference. However, the easiest way is to run the Python test script.
 
-- [HTTPie](https://github.com/RohanNagar/thunder/wiki/Testing-with-HTTPie)
-- [cURL](https://github.com/RohanNagar/thunder/wiki/Testing-with-cURL)
-- [Postman](https://github.com/RohanNagar/thunder/wiki/Testing-with-Postman)
+To run this script, make sure you are in the base lightning directory and run the following command.
 
-Additionally, we hope to have a script written soon that will automate this step.
+```bash
+$ python scripts/tester.py
+```
+
+There are many optional command line arguments for the testing script. When running the script from the command line, adding the `-h` option will display a help message with all optional arguments and their descriptions.
+
+**If you make changes to the public-facing API, you must update the test script!**
+
+After completing these three steps, you are ready to submit a pull request with your changes!
