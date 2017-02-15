@@ -68,7 +68,7 @@ The source code will be compiled, and the tests will run. From here, you can see
 
 The last thing you should do before submitting a pull request is ensure that all of the available endpoints work correctly. These can be tested a few ways, depending on your preference. However, the easiest way is to run the Python test script.
 
-To run this script, make sure you are in the base lightning directory and run the following command.
+To run this script, make sure you are in the base thunder directory and run the following command.
 
 ```bash
 $ python scripts/tester.py
