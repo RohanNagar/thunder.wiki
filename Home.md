@@ -7,3 +7,4 @@ Thunder is a REST API that interfaces with a DynamoDB database to provide an eas
 
 ### Development Guides
 - [Testing Overview](https://github.com/RohanNagar/thunder/wiki/Testing-Overview)
+- [Performing a Release](https://github.com/RohanNagar/thunder/wiki/Performing-a-Release)
