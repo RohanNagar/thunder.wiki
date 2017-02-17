@@ -1,11 +1,15 @@
 ## Upcoming
 
 ### v0.5.0
+* Moved DynamoDB table name to configuration file
+* Replaced the `username` PilotUser field with an `email` field
+* Upgraded AWS DynamoDB SDK to 1.11.91
+  * Removed DynamoDB endpoint from configuration file, it is now coded in
+* Upgraded Checkstyle to 7.5.1
+* Upgraded Dagger to 2.9
 * Upgraded Dropwizard to 1.0.6
 * Upgraded Guava to 21.0
 * Upgraded Jackson to 2.7.8
-* Moved DynamoDB table name to configuration file
-* Replaced the `username` PilotUser field with an `email` field
 * Improved unit testing
 * Improved endpoint testing
 * Updated documentation
