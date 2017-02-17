@@ -1,5 +1,15 @@
 ## Upcoming
 
+### v1.0.0
+
+_No changes made yet._
+
+## Release
+
+_No release versions available yet._
+
+## Pre-Release
+
 ### v0.5.0
 * Replaced the `username` PilotUser field with an `email` field
 * Reordered the parameters on `getUser()`, `updateUser()`, and `deleteUser()` methods in `ThunderClient`
@@ -15,12 +25,6 @@
 * Improved unit testing
 * Improved endpoint testing
 * Updated documentation
-
-## Release
-
-_No release versions available yet._
-
-## Pre-Release
 
 ### v0.4.1
 * Fix bug where when DynamoDB was down, the response returned would be an Internal Server Error
