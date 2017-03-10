@@ -2,7 +2,7 @@
 
 ### v1.0.0
 
-_No changes made yet._
+* Moved all logging from console to files
 
 ## Release
 
