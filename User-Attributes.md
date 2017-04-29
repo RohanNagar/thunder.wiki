@@ -5,6 +5,8 @@ Each user stored and retrieved by Thunder will have the following attributes.
 
 - `password` The user's password as a string. This is always required, and will always be passed around as a hashed version of the actual password. The only time the password should be plain text is when the user types it in right before it gets hashed.
 
+- `dropboxAccessToken` A string representing the access token for the user's Dropbox account. This can be null if the user has not authorized the client application to use their Dropbox account.
+
 - `facebookAccessToken` A string representing the access token for the user's Facebook account. This can be null if the user has not authorized the client application to use their Facebook account.
 
 - `twitterAccessToken` A string representing the the access token for the user's Twitter account. This can be null if the user has not authorized the client application to use their Twitter account.
