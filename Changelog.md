@@ -2,8 +2,8 @@
 
 ### v1.0.0
 
-* **Added Dropbox OAuth credentials to PilotUser**
-* Moved all logging from console to files
+* Much improved logging
+* Minor code quality improvements
 
 ## Release
 
