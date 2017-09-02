@@ -4,6 +4,7 @@
 
 * Much improved logging
 * Minor code quality improvements
+* Better handling of AWS errors
 
 ## Release
 
