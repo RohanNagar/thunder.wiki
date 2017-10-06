@@ -4,6 +4,7 @@
 
 * New query parameter `email` for `PUT /users`.
   * This allows for updates to the email address. Put the existing email address as the query parameter, and the new email in the body of the Pilot user.
+  * Corresponding updates to `ThunderClient` to include the new `email` parameter on the `updateUser()` method.
 * Much improved logging
 * Better handling of AWS errors
 * Minor code quality improvements
