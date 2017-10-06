@@ -1,10 +1,12 @@
 ## Upcoming
 
-### v1.0.0
+### v0.6.0
 
+* New query parameter `email` for `PUT /users`.
+  * This allows for updates to the email address. Put the existing email address as the query parameter, and the new email in the body of the Pilot user.
 * Much improved logging
-* Minor code quality improvements
 * Better handling of AWS errors
+* Minor code quality improvements
 
 ## Release
 
