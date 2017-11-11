@@ -1,19 +1,22 @@
 ## Upcoming
 
-### v0.6.0
+### v1.1.0
 
+_No changes yet._
+
+## Release
+
+### v1.0.0
+* New resource `VerificationResource`. Provides two endpoints:
+  * `POST /verify` - sends an email to a user providing them the ability to verify their email address. Uses Amazon SES to send the email.
+  * `GET /verify` - the user is sent to this endpoint in the email, which will handle validating the verification token and marking the user as verified.
 * New query parameter `email` for `PUT /users`.
   * This allows for updates to the email address. Put the existing email address as the query parameter, and the new email in the body of the Pilot user.
   * Corresponding updates to `ThunderClient` to include the new `email` parameter on the `updateUser()` method.
-* Validation of email addresses when creating or updating a user
 * Removed Guava and Commons-Codec dependencies, replaced with pure Java 8
 * Much improved logging
 * Better handling of AWS errors
 * Minor code quality improvements
-
-## Release
-
-_No release versions available yet._
 
 ## Pre-Release
 
