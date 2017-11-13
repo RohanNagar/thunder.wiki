@@ -2,7 +2,8 @@
 
 ### v1.1.0
 
-_No changes yet._
+* Remove basic auth from `GET /verify`
+* Fix bug with the link in sent emails
 
 ## Release
 
