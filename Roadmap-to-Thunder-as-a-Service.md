@@ -32,6 +32,7 @@ dynamo:
 ses:
   endpoint:
   region:
+  from: noreply@sanctionco.com
 
 # Approved Application Authentication Credentials
 approved-keys:
