@@ -10,3 +10,52 @@ Step 2: Enabling Configuration
 
 Step 3: Create Portal
 - [ ] Build website that will act as a portal and allow for customization (User sign up, billing, dashboard)
+
+### Desired Configuration Layout:
+
+```yaml
+# Additional user properties
+user-properties:
+  - name: facebookAccessToken
+    type: string
+
+# Enable or disable email verification
+email-verification: false
+
+# Information to access DynamoDB
+dynamo:
+  endpoint:
+  region:
+  table-name:
+
+# Information to access SES
+ses:
+  endpoint:
+  region:
+
+# Approved Application Authentication Credentials
+approved-keys:
+  - application: lightning
+    secret: secret
+
+# Server configuration
+server:
+  applicationConnectors:
+    - type: http
+      port: 8080
+  adminConnectors:
+    - type: http
+      port: 8081
+  requestLog:
+    appenders:
+      - type: file
+        currentLogFilename: /var/log/thunder/thunder-requests.log
+        archivedLogFilenamePattern: /var/log/thunder/thunder-requests-%d.log
+
+logging:
+  level: INFO
+  appenders:
+    - type: file
+      currentLogFilename: /var/log/thunder/thunder.log
+      archivedLogFilenamePattern: /var/log/thunder/thunder-%d.log
+```
