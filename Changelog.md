@@ -2,8 +2,15 @@
 
 ### v1.1.0
 
-* Remove basic auth from `GET /verify`
-* Fix bug with the link in sent emails
+#### API Level
+* Removed basic auth from `GET /verify`
+* Fixed bug with the link in sent emails
+
+#### Application Layer
+* Moved SES Configuration to the `config.yaml`, including: `endpoint`, `region`, and `fromAddress`
+
+#### Developer Improvements
+* Improved `tester.py` script
 
 ## Release
 
