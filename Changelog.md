@@ -8,6 +8,7 @@
 
 #### Application Layer
 * Moved SES Configuration to the `config.yaml`, including: `endpoint`, `region`, and `fromAddress`
+* Added `endpoint` and `region` for DynamoDB to the `config.yaml`
 
 #### Developer Improvements
 * Improved `tester.py` script
