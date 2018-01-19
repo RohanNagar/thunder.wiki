@@ -1,0 +1,16 @@
+|Label|Issue Meaning|Pull Request Meaning|
+|---|---|---|
+|![#ad0d33](https://placehold.it/15/ad0d33/000000?text=+)<br>`blocked`|The issue cannot be resolved because it is blocked by a dependency or a language limitation.|The pull request cannot be merged because it is blocked by another PR or a dependency.|
+|![#ee0701](https://placehold.it/15/ee0701/000000?text=+)<br>`bug`|The issue is a bug in the code.|The pull request addresses a code bug.|
+|![#fbca04](https://placehold.it/15/fbca04/000000?text=+)<br>`code quality`|The issue relates to code quality such as comments, style, and best practices.|The pull request addresses code quality by fixing style or adding comments.|
+|![#673ab7](https://placehold.it/15/673ab7/000000?text=+)<br>`dev tools`|The issue discusses development tools like Maven, documentation, code coverage, integration tests, Travis CI, and more.|The PR addresses development tools by making them easier to use or adding new ones.|
+|![#cccccc](https://placehold.it/15/cccccc/000000?text=+)<br>`duplicate`|The issue is a duplicate of another issue. All owners should link to the duplicate issue when closing a duplicate.|The pull request is a duplicate of another pull request.|
+|![#84b6eb](https://placehold.it/15/84b6eb/000000?text=+)<br>`enhancement`|The issue discusses an enhancement to an existing feature. For example, a possible enhancement to getting a user from the database is logging the time it took to retrieve the user.|The pull request implements an enhancement to an existing feature.|
+|![#d4c5f9](https://placehold.it/15/d4c5f9/000000?text=+)<br>`feature`|The issue relates to adding a new feature to the application.|The pull request implements a new feature.|
+|![#128a0c](https://placehold.it/15/128a0c/000000?text=+)<br>`help wanted`|The owners of the application want help from the community on this issue specifically.|The owners of the application want help from the community to review or improve the pull request.|
+|![#8BC34A](https://placehold.it/15/8BC34A/000000?text=+)<br>`infrastructure`|The issue relates to the infrastructure of the application when deployed. This can be related to Docker, AWS, Kubernetes, and more.|The pull request adds or removes infrastructure-related code.|
+|![#e6e6e6](https://placehold.it/15/e6e6e6/000000?text=+)<br>`invalid`|The issue does not make sense in the context of the application.|The pull request does not provide any meaningful contribution.|
+|![#e99695](https://placehold.it/15/e99695/000000?text=+)<br>`low priority`|The issue has low priority, which means other issues will be more important to resolve before this one.|The pull request does not need to be reviewed or merged with any urgency.|
+|![#fcc276](https://placehold.it/15/fcc276/000000?text=+)<br>`dependencies`|The issue relates to code dependencies, such as the dependencies found in the `pom.xml` file. It can be related to bugs in dependencies or the need to upgrade.|The pull request upgrades a dependency or adds/removes dependencies.|
+|![#cc317c](https://placehold.it/15/cc317c/000000?text=+)<br>`question`|The issue is a question about the application.|N/A. Should not be used for pull requests.|
+|![#009688](https://placehold.it/15/009688/000000?text=+)<br>`testing`|The issue relates to unit tests or integration testing.|The pull request adds/removes unit tests or integration tests.|
