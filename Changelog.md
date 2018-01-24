@@ -10,8 +10,11 @@
 * Moved SES Configuration to the `config.yaml`, including: `endpoint`, `region`, and `fromAddress`
 * Added `endpoint` and `region` for DynamoDB to the `config.yaml`
 
-#### Developer Improvements
+#### DevOps Improvements
 * Improved `tester.py` script
+
+#### Dependency Upgrades
+* `dagger` 2.9 -> 2.14.1
 
 ## Release
 
