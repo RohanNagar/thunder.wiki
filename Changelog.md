@@ -14,7 +14,8 @@
 * Improved `tester.py` script
 
 #### Dependency Upgrades
-* `dagger` 2.9 -> 2.14.1
+* `dagger` 2.9 -> 2.14.1 [No code changes required]
+* `mockito` 1.10.19 -> 2.13.0 [No code changes required]
 
 ## Release
 
