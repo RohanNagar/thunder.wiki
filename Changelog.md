@@ -12,10 +12,13 @@
 
 #### DevOps Improvements
 * Improved `tester.py` script
+* Added step to Travis to publish application jar to Github Releases
 
 #### Dependency Upgrades
 * `dagger` 2.9 -> 2.14.1 [No code changes required]
-* `mockito` 1.10.19 -> 2.13.0 [No code changes required]
+* `dropwizard` 1.0.6 -> 1.2.3 [No code changes required]
+* `jackson` 2.7.8 -> 2.9.4 [No code changes required]
+* `mockito` 1.10.19 -> 2.13.0 [Replaced deprecated `Matchers` with `ArgumentMatchers`]
 
 ## Release
 
