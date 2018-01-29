@@ -15,6 +15,7 @@
 * Added step to Travis to publish application jar to Github Releases
 
 #### Dependency Upgrades
+* `aws-java-sdk` 1.11.x -> 1.11.271
 * `dagger` 2.9 -> 2.14.1 [No code changes required]
 * `dropwizard` 1.0.6 -> 1.2.3 [No code changes required]
 * `jackson` 2.7.8 -> 2.9.4 [No code changes required]
