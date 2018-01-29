@@ -17,6 +17,6 @@ Keep up-to-date by viewing the [changelog](https://github.com/RohanNagar/thunder
 
 ### Thunder Development Guides
 - [Testing Overview](https://github.com/RohanNagar/thunder/wiki/Testing-Overview)
-- [Running Python Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Python-Scripts)
+- [Running Node.js Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
 - [Performing a Release](https://github.com/RohanNagar/thunder/wiki/Performing-a-Release)
 - [Explanation of Issue/PR Labels](https://github.com/RohanNagar/thunder/wiki/Explanation-of-Issue-and-PR-Labels)
