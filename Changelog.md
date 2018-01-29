@@ -11,8 +11,7 @@
 * Added `endpoint` and `region` for DynamoDB to the `config.yaml`
 
 #### DevOps Improvements
-* Improved `tester.py` script
-* Added step to Travis to publish application jar to Github Releases
+* Replaced Python scripts with improved Node.js scripts
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.x -> 1.11.271
