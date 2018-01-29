@@ -15,9 +15,9 @@
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.x -> 1.11.271
-* `dagger` 2.9 -> 2.14.1 [No code changes required]
-* `dropwizard` 1.0.6 -> 1.2.3 [No code changes required]
-* `jackson` 2.7.8 -> 2.9.4 [No code changes required]
+* `dagger` 2.9 -> 2.14.1
+* `dropwizard` 1.0.6 -> 1.2.3
+* `jackson` 2.7.8 -> 2.9.4
 * `mockito` 1.10.19 -> 2.13.0 [Replaced deprecated `Matchers` with `ArgumentMatchers`]
 
 ## Release
