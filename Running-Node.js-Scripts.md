@@ -55,7 +55,7 @@ Then, run the script using the following command (supplying the optional argumen
 $ node scripts/src/test-runner.js -f <filename> -e <endpoint> -a <auth> -vb
 ```
 
-> Note: Be sure to remove the arguments that are not needed! Also, if using an optional argument, be sure to replace the entire `<filename>`, including the brackets.
+> Note: Be sure to remove the arguments that are not needed! Also, if using an optional argument, be sure to replace the entire `<argname>`, including the brackets.
 
 ### Single Operations
 
