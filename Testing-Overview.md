@@ -66,12 +66,38 @@ The source code will be compiled, and the tests will run. From here, you can see
 
 ### 3. Test the Endpoints
 
-The last thing you should do before submitting a pull request is ensure that all of the available endpoints work correctly. These can be tested a few ways, depending on your preference. However, the easiest way is to run the Python test script.
+The last thing you should do before submitting a pull request is ensure that all of the available endpoints work correctly. These can be tested a few ways, depending on your preference. However, the easiest way is to run the Node.js test script.
 
-To run this script, make sure you are in the base thunder directory and run the following command.
+First, get set up with Node.js. You will need to install the latest version of [Node.js](https://nodejs.org/en/) and [NPM](https://www.npmjs.com/). If you're developing on macOS, installation is easy with [Homebrew](https://brew.sh/). Simply run the following command.
 
 ```bash
-$ python scripts/tester.py
+$ brew install node
+```
+
+Once Node and NPM are installed, we need to install the requirements for the test scripts. Run the following commands.
+
+```bash
+$ cd scripts/
+
+$ npm install
+
+$ cd ../
+```
+
+This goes into the `scripts/` directory, installs the required packages that are defined in the `package.json` file, and then returns to the base directory.
+
+Next, start Thunder by running the application jar with the `dev-config` configuration file. From the base Thunder directory:
+
+```bash
+$ java -jar application/target/application-*.jar server config/dev-config.yaml
+```
+
+Finally, to run the full integration test script, navigate back to the `scripts/` directory and run the script using Node.
+
+```bash
+$ cd scripts/
+
+$ node src/test-runner.js
 ```
 
 There are many optional command line arguments for the testing script. When running the script from the command line, adding the `-h` option will display a help message with all optional arguments and their descriptions.
