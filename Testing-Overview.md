@@ -86,10 +86,10 @@ $ cd ../
 
 This goes into the `scripts/` directory, installs the required packages that are defined in the `package.json` file, and then returns to the base directory.
 
-Next, start Thunder by running the application jar with the `dev-config` configuration file. From the base Thunder directory:
+Next, start Thunder by running the application jar with the `test-config` configuration file. From the base Thunder directory:
 
 ```bash
-$ java -jar application/target/application-*.jar server config/dev-config.yaml
+$ java -jar application/target/application-*.jar server config/test-config.yaml
 ```
 
 Finally, to run the full integration test script, navigate back to the `scripts/` directory and run the script using Node.
