@@ -1,8 +1,6 @@
-The Thunder Java client is available on [JitPack](https://jitpack.io/#RohanNagar/thunder). To add the client to your Gradle, Maven, sbt, or Leiningen project, follow the instructions at that link.
+The Thunder Java client is available on [JitPack](https://jitpack.io/#RohanNagar/thunder). To add the client to your Gradle, Maven, sbt, or Leiningen project, follow the instructions given at that link. For Maven, you can also read the following instructions.
 
-For Maven, you can also read the following instructions.
-
-First, add the JitPack repository to your `pom.xml`
+First, add the JitPack repository to your `pom.xml`.
 
 ```xml
 <repositories>
