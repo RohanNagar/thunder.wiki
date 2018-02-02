@@ -4,7 +4,7 @@
 |![#ee0701](https://placehold.it/15/ee0701/000000?text=+)<br>`bug`|The issue is a bug in the code.|The pull request addresses a code bug.|
 |![#fbca04](https://placehold.it/15/fbca04/000000?text=+)<br>`code quality`|The issue relates to code quality such as comments, style, and best practices.|The pull request addresses code quality by fixing style or adding comments.|
 |![#673ab7](https://placehold.it/15/673ab7/000000?text=+)<br>`dev tools`|The issue discusses development tools like Maven, documentation, code coverage, integration tests, Travis CI, and more.|The PR addresses development tools by making them easier to use or adding new ones.|
-|![#f481c1](https://placehold.it/15/f481c1/000000?text=+)<br>`documentation`|The issue refers to improving or adding documentation.|The PR adds, removes, or changes documentation.|
+|![#f291d0](https://placehold.it/15/f291d0/000000?text=+)<br>`documentation`|The issue refers to improving or adding documentation.|The PR adds, removes, or changes documentation.|
 |![#cccccc](https://placehold.it/15/cccccc/000000?text=+)<br>`duplicate`|The issue is a duplicate of another issue. All owners should link to the duplicate issue when closing a duplicate.|The pull request is a duplicate of another pull request.|
 |![#84b6eb](https://placehold.it/15/84b6eb/000000?text=+)<br>`enhancement`|The issue discusses an enhancement to an existing feature. For example, a possible enhancement to getting a user from the database is logging the time it took to retrieve the user.|The pull request implements an enhancement to an existing feature.|
 |![#d4c5f9](https://placehold.it/15/d4c5f9/000000?text=+)<br>`feature`|The issue relates to adding a new feature to the application.|The pull request implements a new feature.|
