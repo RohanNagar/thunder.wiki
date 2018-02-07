@@ -1,5 +1,10 @@
 ## Upcoming
 
+### v1.1.1
+
+
+## Release
+
 ### v1.1.0
 
 #### API Level
@@ -19,8 +24,6 @@
 * `dropwizard` 1.0.6 -> 1.2.3
 * `jackson` 2.7.8 -> 2.9.4
 * `mockito` 1.10.19 -> 2.13.0 [Replaced deprecated `Matchers` with `ArgumentMatchers`]
-
-## Release
 
 ### v1.0.0
 * New resource `VerificationResource`. Provides two endpoints:
