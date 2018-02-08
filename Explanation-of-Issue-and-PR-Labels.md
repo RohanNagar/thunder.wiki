@@ -14,4 +14,5 @@
 |![#e99695](https://placehold.it/15/e99695/000000?text=+)<br>`low priority`|The issue has low priority, which means other issues will be more important to resolve before this one.|The pull request does not need to be reviewed or merged with any urgency.|
 |![#fcc276](https://placehold.it/15/fcc276/000000?text=+)<br>`dependencies`|The issue relates to code dependencies, such as the dependencies found in the `pom.xml` file. It can be related to bugs in dependencies or the need to upgrade.|The pull request upgrades a dependency or adds/removes dependencies.|
 |![#cc317c](https://placehold.it/15/cc317c/000000?text=+)<br>`question`|The issue is a question about the application.|N/A. Should not be used for pull requests.|
+|![#036daf](https://placehold.it/15/036daf/000000?text=+)<br>`releases`|The issue is related to creating a new release version.|The pull request creates a new release version.|
 |![#009688](https://placehold.it/15/009688/000000?text=+)<br>`testing`|The issue relates to unit tests or integration testing.|The pull request adds/removes unit tests or integration tests.|
