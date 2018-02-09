@@ -1,12 +1,8 @@
-# Upcoming
-
-## v1.1.2
-
+## v1.1.2 [Upcoming]
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.273 -> 1.11.274
 
-# Release
 
 ## v1.1.1
 
@@ -16,6 +12,7 @@
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.272 -> 1.11.273
+
 
 ## v1.1.0
 
@@ -37,6 +34,7 @@
 * `jackson` 2.7.8 -> 2.9.4
 * `mockito` 1.10.19 -> 2.13.0 [Replaced deprecated `Matchers` with `ArgumentMatchers`]
 
+
 ## v1.0.0
 * New resource `VerificationResource`. Provides two endpoints:
   * `POST /verify` - sends an email to a user providing them the ability to verify their email address. Uses Amazon SES to send the email.
@@ -49,7 +47,6 @@
 * Better handling of AWS errors
 * Minor code quality improvements
 
-# Pre-Release
 
 ## v0.5.0
 * Replaced the `username` PilotUser field with an `email` field
@@ -67,9 +64,11 @@
 * Improved endpoint testing
 * Updated documentation
 
+
 ## v0.4.1
 * Fix bug where when DynamoDB was down, the response returned would be an Internal Server Error
 * Improve Client unit tests
+
 
 ## v0.4.0
 * Upgrade Dropwizard to 0.9.2
@@ -80,14 +79,17 @@
 * Improved testing
 * Better documentation
 
+
 ## v0.3.0
 * Refactored StormUser to PilotUser in light of project change
+
 
 ## v0.2.0
 * Added an ID field to objects in database
 * Added authentication to all endpoints
 * Added a healthcheck to determine if DynamoDB is available
 * Included Dropwizard metrics to count endpoint requests
+
 
 ## v0.1.0
 * Initial pre-release
