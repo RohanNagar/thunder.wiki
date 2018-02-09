@@ -1,11 +1,23 @@
-## Upcoming
+# Upcoming
 
-### v1.1.1
+## v1.1.2
 
 
-## Release
+#### Dependency Upgrades
+* `aws-java-sdk` 1.11.273 -> 1.11.274
 
-### v1.1.0
+# Release
+
+## v1.1.1
+
+#### DevOps Improvements
+* Travis now deploys release jars to the Github Releases Page!
+* Bug fix for compiling project on earlier versions of Maven (fixes JitPack build)
+
+#### Dependency Upgrades
+* `aws-java-sdk` 1.11.272 -> 1.11.273
+
+## v1.1.0
 
 #### API Level
 * Removed basic auth from `GET /verify`
@@ -19,13 +31,13 @@
 * Replaced Python scripts with improved Node.js scripts
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.x -> 1.11.271
+* `aws-java-sdk` 1.11.x -> 1.11.272
 * `dagger` 2.9 -> 2.14.1
 * `dropwizard` 1.0.6 -> 1.2.3
 * `jackson` 2.7.8 -> 2.9.4
 * `mockito` 1.10.19 -> 2.13.0 [Replaced deprecated `Matchers` with `ArgumentMatchers`]
 
-### v1.0.0
+## v1.0.0
 * New resource `VerificationResource`. Provides two endpoints:
   * `POST /verify` - sends an email to a user providing them the ability to verify their email address. Uses Amazon SES to send the email.
   * `GET /verify` - the user is sent to this endpoint in the email, which will handle validating the verification token and marking the user as verified.
@@ -37,9 +49,9 @@
 * Better handling of AWS errors
 * Minor code quality improvements
 
-## Pre-Release
+# Pre-Release
 
-### v0.5.0
+## v0.5.0
 * Replaced the `username` PilotUser field with an `email` field
 * Reordered the parameters on `getUser()`, `updateUser()`, and `deleteUser()` methods in `ThunderClient`
 * Moved DynamoDB table name to configuration file `config.yaml`
@@ -55,11 +67,11 @@
 * Improved endpoint testing
 * Updated documentation
 
-### v0.4.1
+## v0.4.1
 * Fix bug where when DynamoDB was down, the response returned would be an Internal Server Error
 * Improve Client unit tests
 
-### v0.4.0
+## v0.4.0
 * Upgrade Dropwizard to 0.9.2
 * Upgrade AWS DynamoDB SDK to 1.10.68
 * Upgrade Guava to 19.0
@@ -68,14 +80,14 @@
 * Improved testing
 * Better documentation
 
-### v0.3.0
+## v0.3.0
 * Refactored StormUser to PilotUser in light of project change
 
-### v0.2.0
+## v0.2.0
 * Added an ID field to objects in database
 * Added authentication to all endpoints
 * Added a healthcheck to determine if DynamoDB is available
 * Included Dropwizard metrics to count endpoint requests
 
-### v0.1.0
+## v0.1.0
 * Initial pre-release
