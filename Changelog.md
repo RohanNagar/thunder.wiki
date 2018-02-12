@@ -1,7 +1,10 @@
 ## v1.1.2 [Upcoming]
 
+#### DevOps Improvements
+* Travis now runs integration tests on PR checks and commits to master
+
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.273 -> 1.11.274
+* `aws-java-sdk` 1.11.273 -> 1.11.275
 
 
 ## v1.1.1
