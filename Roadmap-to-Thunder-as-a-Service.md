@@ -1,5 +1,5 @@
 Step 1: Finalizing basic Thunder
-- [ ] Improve Testing and build process
+- [x] Improve Testing and build process
 - [ ] Containerize with Docker and finalize release process
 - [ ] Set up pipeline to easily deploy Docker image and configuration into AWS
 
