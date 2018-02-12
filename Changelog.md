@@ -6,6 +6,9 @@
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.273 -> 1.11.275
 
+* _Node.js (DevOps) Dependencies:_
+  * _`aws-ses-local` 1.1.1 -> 1.3.0_
+  * _`aws-sdk` 2.152.0 -> 2.192.0_
 
 ## v1.1.1
 
