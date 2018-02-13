@@ -1,4 +1,8 @@
-## v1.1.2 [Upcoming]
+## v1.1.3 [Upcoming]
+
+_No changes yet._
+
+## v1.1.2
 
 #### DevOps Improvements
 * Travis now runs integration tests on PR checks and commits to master
