@@ -1,6 +1,11 @@
 ## v1.1.3 [Upcoming]
 
-_No changes yet._
+#### Dependency Upgrades
+* `aws-java-sdk` 1.11.275 -> 1.11.276
+* `mockito` 2.13.0 -> 2.15.0
+
+* _Node.js (DevOps) Dependencies:_
+  * _`aws-sdk` 2.192.0 -> 2.193.0_
 
 ## v1.1.2
 
