@@ -2,6 +2,7 @@
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.275 -> 1.11.276
+* `checkstyle` 8.2 -> 8.8 [Change `ImportOrder` check to `CustomImportOrder`]
 * `mockito` 2.13.0 -> 2.15.0
 * _Node.js (DevOps) Dependencies:_
   * _`aws-sdk` 2.192.0 -> 2.193.0_
