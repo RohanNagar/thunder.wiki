@@ -57,6 +57,10 @@ $ node scripts/src/test-runner.js -f <filename> -e <endpoint> -a <auth> -vb
 
 > Note: Be sure to remove the arguments that are not needed! Also, if using an optional argument, be sure to replace the entire `<argname>`, including the brackets.
 
+#### Bash Script
+
+An even easier way to run the full integration test is by using the [bash script](https://github.com/RohanNagar/thunder/blob/master/scripts/run-integration-tests.sh), `run-integration-tests.sh`. This script will start Thunder, run the `test-runner.js` script with the default argument values, then stop Thunder and report success or failure.
+
 ### Single Operations
 
 Each of Thunder's endpoints can be called directly using the `scripts/src/run-thunder-command.js` script. This provides more convenience when needing to do a single operation, either during testing or in production.
