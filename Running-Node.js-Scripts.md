@@ -2,9 +2,13 @@ There are a few [Node.js](https://nodejs.org/en/) scripts that make it more conv
 
 > Note: These scripts were last tested on Node.js version 9.4.0
 
-## Install Node.js/NPM
+#### How to get started:
+1. [Install Node.js/NPM](#install-nodejsnpm)
+2. [Install Packages](#install-packages)
+3. [Run Available Scripts](#available-scripts)
 
-To get started, install [Node.js](https://nodejs.org/en/) and [NPM](https://www.npmjs.com/) using [Homebrew](https://brew.sh/) on macOS. If you are on Windows or Linux, please check out the Node.js [documentation](https://nodejs.org/en/download/package-manager/) for installation instructions.
+## Install Node.js/NPM
+First, install [Node.js](https://nodejs.org/en/) and [NPM](https://www.npmjs.com/) using [Homebrew](https://brew.sh/) on macOS. If you are on Windows or Linux, please check out the Node.js [documentation](https://nodejs.org/en/download/package-manager/) for installation instructions.
 
 ```bash
 $ brew install node
@@ -34,7 +38,7 @@ Currently, there is a comprehensive integration testing script and a script to r
 
 ### JSON File
 
-By default, some user information for the scripts are taken from the `scripts/resources/user_details.json` file. You can modify this file to change the information that the scripts use, or you can provide your own file and pass it as a command line argument to the scripts. Use the default file as a reference when creating your own.
+By default, some user information for the scripts are taken from the `scripts/resources/user_details.json` file. You can modify this file to change the information that the scripts use, or you can provide your own file and pass it as a command line argument to the scripts. Use the [default file](https://github.com/RohanNagar/thunder/blob/master/scripts/resources/user_details.json) as a reference when creating your own.
 
 ### Integration Testing
 
@@ -49,13 +53,13 @@ The main testing file is `scripts/src/test-runner.js`. This script will test all
 |-a|The basic authentication credentials in the form `{app_name}:{app_secret}`.|`application:secret`|
 |-vb|Increase the output verbosity.|`False`|
 
-Then, run the script using the following command (supplying the optional arguments if needed):
+Run the script using the following command (supplying the optional arguments if needed):
 
 ```bash
 $ node scripts/src/test-runner.js -f <filename> -e <endpoint> -a <auth> -vb
 ```
 
-> Note: Be sure to remove the arguments that are not needed! Also, if using an optional argument, be sure to replace the entire `<argname>`, including the brackets.
+> Be sure to remove the arguments that are not needed! Also, if using an optional argument, be sure to replace the entire `<argname>`, including the brackets.
 
 #### Bash Script
 
