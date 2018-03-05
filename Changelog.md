@@ -1,12 +1,13 @@
 ## v1.1.3 [Upcoming]
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.275 -> 1.11.285
+* `aws-java-sdk` 1.11.275 -> 1.11.289
 * `checkstyle` 8.2 -> 8.8 [Change `ImportOrder` check to `CustomImportOrder`]
+* `dropwizard` 1.2.3 -> 1.2.4
 * `mockito` 2.13.0 -> 2.15.0
 * _Node.js (DevOps) Dependencies:_
   * _`argparse` 1.0.9 -> 1.0.10_
-  * _`aws-sdk` 2.192.0 -> 2.202.0_
+  * _`aws-sdk` 2.192.0 -> 2.205.0_
 
 ## v1.1.2
 
