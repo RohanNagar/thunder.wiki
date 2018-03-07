@@ -1,5 +1,8 @@
 ## v1.1.3 [Upcoming]
 
+#### Client
+* Added `sendVerificationEmail()` method that calls `POST /verify`
+
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.275 -> 1.11.289
 * `checkstyle` 8.2 -> 8.8 [Change `ImportOrder` check to `CustomImportOrder`]
@@ -8,6 +11,7 @@
 * _Node.js (DevOps) Dependencies:_
   * _`argparse` 1.0.9 -> 1.0.10_
   * _`aws-sdk` 2.192.0 -> 2.205.0_
+
 
 ## v1.1.2
 
@@ -19,6 +23,7 @@
 * _Node.js (DevOps) Dependencies:_
   * _`aws-ses-local` 1.1.1 -> 1.3.0_
   * _`aws-sdk` 2.152.0 -> 2.192.0_
+
 
 ## v1.1.1
 
@@ -32,7 +37,7 @@
 
 ## v1.1.0
 
-#### API Level
+#### API
 * Removed basic auth from `GET /verify`
 * Fixed bug with the link in sent emails
 
