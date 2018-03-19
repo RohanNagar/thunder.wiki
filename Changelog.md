@@ -4,14 +4,14 @@
 * Added `sendVerificationEmail()` method that calls `POST /verify`
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.275 -> 1.11.292
+* `aws-java-sdk` 1.11.275 -> 1.11.297
 * `checkstyle` 8.2 -> 8.8 [Change `ImportOrder` check to `CustomImportOrder`]
 * `dagger` 2.14.1 -> 2.15
-* `dropwizard` 1.2.3 -> 1.2.4
-* `mockito` 2.13.0 -> 2.15.0
+* `dropwizard` 1.2.3 -> 1.3.0
+* `mockito` 2.13.0 -> 2.16.0
 * _Node.js (DevOps) Dependencies:_
   * _`argparse` 1.0.9 -> 1.0.10_
-  * _`aws-sdk` 2.192.0 -> 2.207.0_
+  * _`aws-sdk` 2.192.0 -> 2.211.0_
   * _`request` 2.83.0 -> 2.85.0_
 
 
