@@ -1,18 +1,25 @@
-Step 1: Finalizing basic Thunder
+## v1.2
 - [x] Improve Testing and build process
 - [ ] Containerize with Docker and finalize release process
-- [ ] Set up pipeline to easily deploy Docker image and configuration into AWS
+- [ ] Set up pipeline to easily deploy Docker image and configuration into K8s Cluster on AWS
+- [ ] Return HTML on user verification
 
-Step 2: Enabling Configuration
-- [ ] Allow the `User` object to be configurable using Dropwizard's Polymorphic Configuration
+## v2.0
+- [ ] Allow the `User` object to be configurable using Dropwizard Configuration
 - [ ] Allow email validation to be turned on or off through configuration (default to on)
 - [ ] Generalize deployment process to allow for multiple deployments
 - [ ] Create process to update configuration and restart Thunder
 
-Step 3: Create Portal
-- [ ] Build website that will act as a portal and allow for customization (User sign up, billing, dashboard)
+## v2.1
+- [ ] Add Azure Cosmos DB implementation
 
-### Desired Configuration Layout:
+## v2.2
+- [ ] Add Google Cloud DB implementation
+
+## Misc
+- [ ] Build webpage that will act as a portal and allow for customization (User sign up, billing, dashboard)
+
+### Eventual Desired Configuration Layout:
 
 ```yaml
 # Additional user properties
