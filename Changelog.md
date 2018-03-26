@@ -21,7 +21,7 @@
 * `checkstyle` 8.2 -> 8.8 [Change `ImportOrder` check to `CustomImportOrder`]
 * `dagger` 2.14.1 -> 2.15
 * `dropwizard` 1.2.3 -> 1.3.0
-* `jacoco-plugin` `0.8.0` -> `0.8.1`
+* `jacoco-plugin` 0.8.0 -> 0.8.1
 * `mockito` 2.13.0 -> 2.16.0
 * `retrofit` 1.9.0 -> 2.4.0
 * _Node.js (DevOps) Dependencies:_
