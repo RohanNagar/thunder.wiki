@@ -1,17 +1,32 @@
-## v1.1.3 [Upcoming]
+## v1.2.0 [Upcoming]
 
 #### Client
+* **Breaking Change** Upgraded Retrofit from v1.9 to v2.4
+  * All endpoint URLs passed into `ThunderBuilder` must end in a slash `/`
+  * `ThunderClient` now returns a `Call<PilotUser>` instead of `PilotUser`. Example:
+
+     1.1.2 (old):
+     ```
+     PilotUser user = thunderClient.getUser("USERNAME", "PASSWORD");
+     ```
+
+     1.2.0 (new):
+     ```
+     PilotUser user = thunderClient.getUser("USERNAME", "PASSWORD").execute().body();
+     ```
 * Added `sendVerificationEmail()` method that calls `POST /verify`
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.275 -> 1.11.297
+* `aws-java-sdk` 1.11.275 -> 1.11.301
 * `checkstyle` 8.2 -> 8.8 [Change `ImportOrder` check to `CustomImportOrder`]
 * `dagger` 2.14.1 -> 2.15
 * `dropwizard` 1.2.3 -> 1.3.0
+* `jacoco-plugin` `0.8.0` -> `0.8.1`
 * `mockito` 2.13.0 -> 2.16.0
+* `retrofit` 1.9.0 -> 2.4.0
 * _Node.js (DevOps) Dependencies:_
   * _`argparse` 1.0.9 -> 1.0.10_
-  * _`aws-sdk` 2.192.0 -> 2.211.0_
+  * _`aws-sdk` 2.192.0 -> 2.213.1_
   * _`request` 2.83.0 -> 2.85.0_
 
 
