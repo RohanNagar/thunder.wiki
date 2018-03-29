@@ -8,6 +8,8 @@ There are a few [Node.js](https://nodejs.org/en/) scripts that make it more conv
 3. [Run Available Scripts](#available-scripts)
 
 ## Install Node.js/NPM
+> Note: If you have already run the `scripts/tools/bootstrap.sh` script, Node.js/NPM should already be installed.
+
 First, install [Node.js](https://nodejs.org/en/) and [NPM](https://www.npmjs.com/) using [Homebrew](https://brew.sh/) on macOS. If you are on Windows or Linux, please check out the Node.js [documentation](https://nodejs.org/en/download/package-manager/) for installation instructions.
 
 ```bash
@@ -63,7 +65,7 @@ $ node scripts/src/test-runner.js -f <filename> -e <endpoint> -a <auth> -vb
 
 #### Bash Script
 
-An even easier way to run the full integration test is by using the [bash script](https://github.com/RohanNagar/thunder/blob/master/scripts/run-integration-tests.sh), `run-integration-tests.sh`. This script will start Thunder, run the `test-runner.js` script with the default argument values, then stop Thunder and report success or failure.
+An even easier way to run the full integration test is by using the [bash script](https://github.com/RohanNagar/thunder/blob/master/scripts/tools/integration-tests.sh), `scripts/tools/integration-tests.sh`. This script will start Thunder, run the `test-runner.js` script with the default argument values, then stop Thunder and report success or failure.
 
 ### Single Operations
 
