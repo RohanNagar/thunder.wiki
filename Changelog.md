@@ -28,7 +28,7 @@
 * `jackson` 2.9.4 -> 2.9.5
 * `jacoco-plugin` 0.8.0 -> 0.8.1
 * `mockito` 2.13.0 -> 2.17.0
-* `retrofit` 1.9.0 -> 2.4.0
+* `retrofit` 1.9.0 -> 2.4.0 [Breaking change - see above]
 * _Node.js (DevOps) Dependencies:_
   * _`argparse` 1.0.9 -> 1.0.10_
   * _`aws-sdk` 2.192.0 -> 2.219.1_
