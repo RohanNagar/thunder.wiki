@@ -18,9 +18,10 @@
 
 #### DevOps
 * Added `bootstrap.sh` script to easily bootstrap a new development machine with dependencies
+* All Node.js code is now being checked for code style using ESLint
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.275 -> 1.11.301
+* `aws-java-sdk` 1.11.275 -> 1.11.306
 * `checkstyle` 8.2 -> 8.8 [Change `ImportOrder` check to `CustomImportOrder`]
 * `dagger` 2.14.1 -> 2.15
 * `dropwizard` 1.2.3 -> 1.3.0
