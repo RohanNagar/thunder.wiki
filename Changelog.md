@@ -16,17 +16,21 @@
      ```
 * Added `sendVerificationEmail()` method that calls `POST /verify`
 
+#### DevOps
+* Added `bootstrap.sh` script to easily bootstrap a new development machine with dependencies
+
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.275 -> 1.11.301
 * `checkstyle` 8.2 -> 8.8 [Change `ImportOrder` check to `CustomImportOrder`]
 * `dagger` 2.14.1 -> 2.15
 * `dropwizard` 1.2.3 -> 1.3.0
+* `jackson` 2.9.4 -> 2.9.5
 * `jacoco-plugin` 0.8.0 -> 0.8.1
-* `mockito` 2.13.0 -> 2.16.0
+* `mockito` 2.13.0 -> 2.17.0
 * `retrofit` 1.9.0 -> 2.4.0
 * _Node.js (DevOps) Dependencies:_
   * _`argparse` 1.0.9 -> 1.0.10_
-  * _`aws-sdk` 2.192.0 -> 2.213.1_
+  * _`aws-sdk` 2.192.0 -> 2.218.1_
   * _`request` 2.83.0 -> 2.85.0_
 
 
