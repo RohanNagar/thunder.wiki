@@ -1,12 +1,11 @@
 - [Home](https://github.com/RohanNagar/thunder/wiki)
 - [Changelog](https://github.com/RohanNagar/thunder/wiki/Changelog)
-- Architecture
+- Application Architecture
   - [Roadmap](https://github.com/RohanNagar/thunder/wiki/Roadmap)
+  - [User Attributes](https://github.com/RohanNagar/thunder/wiki/User-Attributes)
+- Infrastructure
   - [Technology Stack](https://github.com/RohanNagar/thunder/wiki/Technology-Stack)
-  - Application
-    - [User Attributes](https://github.com/RohanNagar/thunder/wiki/User-Attributes)
-  - Deployment Infrastructure
-    - [Deployment Steps](https://github.com/RohanNagar/thunder/wiki/Deployment-Steps)
+  - [Deployment Steps](https://github.com/RohanNagar/thunder/wiki/Deployment-Steps)
 - Developer Guides
   - Development & Testing
     - [Testing Overview](https://github.com/RohanNagar/thunder/wiki/Testing-Overview)
