@@ -14,5 +14,4 @@
     - [Running Node Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
   - Release
     - [Performing a Release](https://github.com/RohanNagar/thunder/wiki/Performing-a-Release)
-- Running and Communicating
-  - [Java Client](https://github.com/RohanNagar/thunder/wiki/Using-the-Java-Client)
+- [Java Client](https://github.com/RohanNagar/thunder/wiki/Using-the-Java-Client)
