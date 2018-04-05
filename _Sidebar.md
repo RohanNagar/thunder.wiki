@@ -12,5 +12,6 @@
     - [Running Node Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
   - Releasing
     - [Performing a Release](https://github.com/RohanNagar/thunder/wiki/Performing-a-Release)
-- User Guides
+- Client Libraries
   - [Java Client](https://github.com/RohanNagar/thunder/wiki/Using-the-Java-Client)
+  - [JavaScript Client](https://github.com/RohanNagar/thunder-client-js)
