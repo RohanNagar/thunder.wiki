@@ -1,5 +1,8 @@
 ## v1.2.0 [Upcoming]
 
+#### Features
+* Add support for returning HTML in the response for `/verify`.
+
 #### Client
 * **Breaking Change** Upgraded Retrofit from v1.9 to v2.4
   * All endpoint URLs passed into `ThunderBuilder` must end in a slash `/`
