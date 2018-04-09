@@ -25,17 +25,17 @@
 * The `thunder-client` code has been moved into its own package [here](https://github.com/RohanNagar/thunder-client-js)
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.275 -> 1.11.306
-* `checkstyle` 8.2 -> 8.8 [Change `ImportOrder` check to `CustomImportOrder`]
+* `aws-java-sdk` 1.11.275 -> 1.11.311
+* `checkstyle` 8.2 -> 8.9 [Change `ImportOrder` check to `CustomImportOrder`]
 * `dagger` 2.14.1 -> 2.15
-* `dropwizard` 1.2.3 -> 1.3.0
+* `dropwizard` 1.2.3 -> 1.3.1
 * `jackson` 2.9.4 -> 2.9.5
 * `jacoco-plugin` 0.8.0 -> 0.8.1
-* `mockito` 2.13.0 -> 2.17.0
+* `mockito` 2.13.0 -> 2.18.0
 * `retrofit` 1.9.0 -> 2.4.0 [Breaking change - see above]
 * _Node.js (DevOps) Dependencies:_
   * _`argparse` 1.0.9 -> 1.0.10_
-  * _`aws-sdk` 2.192.0 -> 2.219.1_
+  * _`aws-sdk` 2.192.0 -> 2.222.1_
   * _`request` 2.83.0 -> 2.85.0_
 
 
