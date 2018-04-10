@@ -23,6 +23,7 @@
 * Added `bootstrap.sh` script to easily bootstrap a new development machine with dependencies
 * All Node.js code is now being checked for code style using ESLint
 * The `thunder-client` code has been moved into its own package [here](https://github.com/RohanNagar/thunder-client-js)
+* Introduce a build on GitLab to enable future Kubernetes deployments
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.275 -> 1.11.311
