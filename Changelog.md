@@ -4,7 +4,7 @@
 * Add support for returning HTML in the response for `/verify`
 
 #### Client
-* **Breaking Change** Upgraded Retrofit from v1.9 to v2.4
+* ⚠️ Upgraded Retrofit from v1.9 to v2.4
   * All endpoint URLs passed into `ThunderBuilder` must end in a slash `/`
   * `ThunderClient` now returns a `Call<PilotUser>` instead of `PilotUser`. Example:
 
@@ -18,12 +18,15 @@
      PilotUser user = thunderClient.getUser("USERNAME", "PASSWORD").execute().body();
      ```
 * Added `sendVerificationEmail()` method that calls `POST /verify`
+* Added `verifyUser()` overload that provides an option for the `ResponseType` (either HTML or JSON)
 
 #### DevOps
 * Added `bootstrap.sh` script to easily bootstrap a new development machine with dependencies
 * All Node.js code is now being checked for code style using ESLint
 * The `thunder-client` code has been moved into its own package [here](https://github.com/RohanNagar/thunder-client-js)
 * Introduce a build on GitLab to enable future Kubernetes deployments
+* Thunder is now available as a Docker image! [Click here](https://hub.docker.com/r/rohannagar/thunder/)
+* Added Kubernetes deployment files to easily deploy Thunder on a K8s cluster
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.275 -> 1.11.311
