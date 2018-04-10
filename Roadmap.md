@@ -1,8 +1,8 @@
 ## v1.2
 - [x] Improve Testing and build process
-- [ ] Containerize with Docker and finalize release process
+- [x] Containerize with Docker and finalize release process
 - [ ] Set up pipeline to easily deploy Docker image and configuration into K8s Cluster on AWS
-- [ ] Return HTML on user verification
+- [x] Return HTML on user verification
 
 ## v2.0
 - [ ] Allow the `User` object to be configurable using Dropwizard Configuration
