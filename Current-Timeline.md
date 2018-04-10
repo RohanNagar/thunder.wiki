@@ -9,7 +9,7 @@
 - Deploy v1.2.0 and see what happens!
   - Fix things that are broken here and deploy new patch versions if necessary (1.2.1, 1.2.2, etc)
 
-# Path to v2.0.0
+## Path to v2.0.0
 - Make User object general
 - Upgrade JUnit version to v5
 - Customizable HTML templates
@@ -18,7 +18,7 @@
 - Update documentation everywhere
 - Deploy v2.0.0!
 
-# Path to v2.1.x
+## Path to v2.1.x
 - Add Azure Cosmos DB integration
 - Add Google Cloud DB integration
 - Allow database to be customizable
