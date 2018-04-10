@@ -24,7 +24,7 @@
 * Added `bootstrap.sh` script to easily bootstrap a new development machine with dependencies
 * All Node.js code is now being checked for code style using ESLint
 * The `thunder-client` code has been moved into its own package [here](https://github.com/RohanNagar/thunder-client-js)
-* Introduce a build on GitLab to enable future Kubernetes deployments
+* Introduce a build on GitLab for Docker builds. See the mirror [here](https://gitlab.com/RohanNagar/thunder)
 * Thunder is now available as a Docker image! [Click here](https://hub.docker.com/r/rohannagar/thunder/)
 * Added Kubernetes deployment files to easily deploy Thunder on a K8s cluster
 
