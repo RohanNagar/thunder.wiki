@@ -1,12 +1,16 @@
 ## Path to v1.2.x
-- Create Kubernetes cluster
-- Test out locally that Thunder can run on the cluster with prod access
-- Create template/script that can create a K8s cluster
-- Create template for DynamoDB table
-- Create new private GitLab repo for config
-- Add config, set up pipeline to deploy to existing K8s cluster
-- Update documentation on how to do all of the above
-- Deploy v1.2.0 and see what happens!
+- [ ] Create Kubernetes cluster
+- [ ] Get SES working on own AWS account
+- [ ] Test out locally that Thunder can run on the cluster with prod access
+- [ ] Create template/script that can create a K8s cluster
+- [x] Create template for DynamoDB table - look at `template` branch
+- [ ] Get Thunder running
+- [ ] Document how to do all of the above
+---
+- [ ] Create new private GitLab repo for config
+- [ ] Add config, set up pipeline to deploy to existing K8s cluster
+- [ ] Update documentation on GitLab pipeline
+- [ ] Deploy v1.2.0 and see what happens!
   - Fix things that are broken here and deploy new patch versions if necessary (1.2.1, 1.2.2, etc)
 
 ## Path to v2.0.0
