@@ -2,8 +2,10 @@ Currently, deploying Thunder requires an AWS account. You will need to create a 
 
 In the coming releases, Thunder will include more options for database providers, which will lessen the AWS requirement.
 
+## Create DynamoDB Table
 To create a DynamoDB table, use the template in `scripts/aws/dynamo-table.yaml` and deploy that template to AWS using CloudFormation. Use the desired table name as the `TableName` parameter to the template.
 
+## Configure SES
 Set up SES using the instructions in the AWS console. If you want to send email from a domain that you own, follow these steps:
 
 1. Choose the "Verify a Domain" option from the SES portal. This will provide you with a DNS verification record set. The set includes:
@@ -16,8 +18,10 @@ Set up SES using the instructions in the AWS console. If you want to send email 
 
 3. Once you receive an email from AWS saying that your email was verified, you should be set up to send emails from SES.
 
+## Create a K8s Cluster
 Create a cluster using Google Kubernetes Engine (GKE), AWS Elastic Container Service (EKS), or Azure Container Service (AKS). Connect to this cluster with `kubectl`.
 
+## Deploy Thunder
 For now, follow the steps given in the README for Kubernetes deployments of Thunder.
 
 [Click here](https://github.com/RohanNagar/thunder#running-on-kubernetes)
