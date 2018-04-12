@@ -1,7 +1,7 @@
 ## Path to v1.2.x
-- [ ] Create Kubernetes cluster
-- [ ] Get SES working on own AWS account
-- [ ] Test out locally that Thunder can run on the cluster with prod access
+- [x] Create Kubernetes cluster
+- [x] Get SES working on own AWS account
+- [x] Test out locally that Thunder can run on the cluster with prod access
 - [ ] Create template/script that can create a K8s cluster
 - [x] Create template for DynamoDB table - look at `template` branch
 - [ ] Get Thunder running
