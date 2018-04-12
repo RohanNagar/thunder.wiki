@@ -4,7 +4,17 @@ In the coming releases, Thunder will include more options for database providers
 
 To create a DynamoDB table, use the template in `scripts/aws/dynamo-table.yaml` and deploy that template to AWS using CloudFormation. Use the desired table name as the `TableName` parameter to the template.
 
-Set up SES using the instructions in the AWS console.
+Set up SES using the instructions in the AWS console. If you want to send email from a domain that you own, follow these steps:
+
+1. Choose the "Verify a Domain" option from the SES portal. This will provide you with a DNS verification record set. The set includes:
+    - Record Name: Used by SES to validate that you own the domain.
+    - Alternate Domain Verification Record: Optional, not necessary.
+    - MX Record: This is used when receiving emails. This can only send to one SMTP server so you can't have multiple MX records and expect the emails to be sent to all of them.
+    - DKIM Record Set: This is keys used to sign emails sent from a domain. They're stored directly in the DNS as records. This is optional as well.
+
+2. Update your domain records with your domain registrar to include the new Record Name `TXT` record.
+
+3. Once you receive an email from AWS saying that your email was verified, you should be set up to send emails from SES.
 
 Create a cluster using Google Kubernetes Engine (GKE), AWS Elastic Container Service (EKS), or Azure Container Service (AKS). Connect to this cluster with `kubectl`.
 
