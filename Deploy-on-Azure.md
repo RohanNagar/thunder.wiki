@@ -18,11 +18,7 @@ $ sudo apt-get update && sudo apt-get install azure-cli
 
 ```bash
 $ az group create --name thunder --location eastus
-
-$ az network public-ip create --name thunder --resource-group thunder --allocation-method Static --dns-name thunder
 ```
-
-Edit the `thunder-deployment.yaml` to include the reserved IP.
 
 ## Create AKS Cluster and Connect
 
