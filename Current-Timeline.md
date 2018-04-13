@@ -1,7 +1,7 @@
 ## Path to v1.2.x
-- [x] Create Kubernetes cluster
 - [x] Get SES working on own AWS account
-- [x] Test out locally that Thunder can run on the cluster with prod access
+- [x] Test out locally that Thunder can run on a cluster with prod access
+- [ ] Create Kubernetes cluster
 - [ ] Create template/script that can create a K8s cluster
 - [x] Create template for DynamoDB table - look at `template` branch
 - [ ] Get Thunder running for Pilot
@@ -9,7 +9,8 @@
 - [ ] Document how to do all of the above
 ---
 - [x] Create new private GitLab repo for config
-- [ ] Add Pilot config to repo, set up pipeline to deploy to existing K8s cluster
+- [x] Add Pilot config to repo
+- [ ] Set up pipeline to deploy to existing K8s cluster
 - [ ] Update documentation on GitLab pipeline
 - [ ] Deploy v1.2.0 and see what happens!
   - Fix things that are broken here and deploy new patch versions if necessary (1.2.1, 1.2.2, etc)
