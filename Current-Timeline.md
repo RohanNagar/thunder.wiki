@@ -1,17 +1,17 @@
 ## Path to v1.2.x
 - [x] Get SES working on own AWS account
 - [x] Test out locally that Thunder can run on a cluster with prod access
-- [ ] Create Kubernetes cluster
-- [ ] Create template/script that can create a K8s cluster
+- [x] Create Kubernetes cluster
+- [ ] Create template/script that can create a K8s cluster **[Moved]**
 - [x] Create template for DynamoDB table - look at `template` branch
-- [ ] Get Thunder running for Pilot
-- [ ] Attach domain name to running instance
-- [ ] Document how to do all of the above
+- [x] Get Thunder running for Pilot
+- [x] Attach domain name to running instance
+- [x] Document how to do all of the above
 ---
 - [x] Create new private GitLab repo for config
 - [x] Add Pilot config to repo
-- [ ] Set up pipeline to deploy to existing K8s cluster
-- [ ] Update documentation on GitLab pipeline
+- [ ] Set up pipeline to deploy to existing K8s cluster **[Moved]**
+- [ ] Update documentation on GitLab pipeline **[Moved]**
 - [ ] Deploy v1.2.0 and see what happens!
   - Fix things that are broken here and deploy new patch versions if necessary (1.2.1, 1.2.2, etc)
 
@@ -22,6 +22,8 @@
 - [ ] Customizable HTML templates
 - [ ] Ability to turn on or off email verification
 - [ ] Publish JavaDocs
+- [ ] Create template/script that can create a K8s cluster
+- [ ] Set up pipeline to deploy Thunder to existing K8s cluster
 - [ ] Update documentation everywhere
 - [ ] Deploy v2.0.0!
 
