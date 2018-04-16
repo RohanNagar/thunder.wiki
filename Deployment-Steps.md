@@ -25,3 +25,13 @@ Create a cluster using Google Kubernetes Engine (GKE), AWS Elastic Container Ser
 For now, follow the steps given in the README for Kubernetes deployments of Thunder.
 
 [Click here](https://github.com/RohanNagar/thunder#running-on-kubernetes)
+
+## Add Domain Record (Optional)
+
+If you have a custom domain name that you own, and you want to point it to your running instance of Thunder, find the IP address of your Load Balancer by running:
+
+```bash
+$ kubectl get svc thunder
+```
+
+and looking for the External IP. Using this IP address, add an `A` record to your domain or subdomain that you want to point to Thunder. If you are on AWS, add a `CNAME` record using the domain name of the Elastic Load Balancer.
