@@ -32,6 +32,10 @@ No changes yet.
 * Thunder is now available as a Docker image! [Click here](https://hub.docker.com/r/rohannagar/thunder/)
 * Added Kubernetes deployment files to easily deploy Thunder on a K8s cluster
 
+#### Miscellaneous
+
+* Code coverage is now at 99% 🎉
+
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.275 -> 1.11.311
 * `checkstyle` 8.2 -> 8.9 [Change `ImportOrder` check to `CustomImportOrder`]
