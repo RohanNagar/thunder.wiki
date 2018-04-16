@@ -39,8 +39,7 @@
 * `retrofit` 1.9.0 -> 2.4.0 [⚠️ Breaking change - see above]
 * _Node.js (DevOps) Dependencies:_
   * _`argparse` 1.0.9 -> 1.0.10_
-  * _`aws-sdk` 2.192.0 -> 2.222.1_
-  * _`request` 2.83.0 -> 2.85.0_
+  * _`aws-sdk` 2.192.0 -> 2.224.1_
 
 
 ## v1.1.2
