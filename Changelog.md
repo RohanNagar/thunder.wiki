@@ -1,4 +1,8 @@
-## v1.2.0 [Upcoming]
+## v2.0.0 [Upcoming]
+
+No changes yet.
+
+## v1.2.0
 
 #### Features
 * Add support for returning HTML in the response for `/verify`
