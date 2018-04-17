@@ -17,8 +17,8 @@
 
 ## v2.1.0
 - [ ] Add Azure Cosmos DB integration
-- [ ] Add Google Cloud DB integration
-- [ ] Allow database provider to be customizable (AWS/Azure/GCS)
+- [ ] Add Google Cloud Platform DB integration
+- [ ] Allow database provider to be customizable (AWS/Azure/GCP)
 - [ ] Deploy v2.1.0!
 
 ## Misc
