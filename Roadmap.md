@@ -7,6 +7,7 @@
 - [ ] Upgrade JUnit version to v5
 - [ ] Customizable HTML templates
 - [ ] Ability to turn on or off email verification
+- [ ] Customizable email messages
 - [ ] Publish JavaDocs
 - [ ] Create template/script that can create a K8s cluster
 - [ ] Set up pipeline to deploy Thunder to existing K8s cluster
