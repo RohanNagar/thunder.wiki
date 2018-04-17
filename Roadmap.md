@@ -4,6 +4,7 @@
 - [ ] Fix config syntax style
 - [ ] Dropwizard validation
 - [ ] Property validation
+- [ ] HTTPS support
 - [ ] Upgrade JUnit version to v5
 - [ ] Customizable HTML templates
 - [ ] Ability to turn on or off email verification
