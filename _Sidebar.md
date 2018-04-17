@@ -5,13 +5,15 @@
   - [User Attributes](https://github.com/RohanNagar/thunder/wiki/User-Attributes)
 - Infrastructure
   - [Technology Stack](https://github.com/RohanNagar/thunder/wiki/Technology-Stack)
-  - [Deployment Steps](https://github.com/RohanNagar/thunder/wiki/Deployment-Steps)
 - Developer Guides
   - Development & Testing
     - [Testing Overview](https://github.com/RohanNagar/thunder/wiki/Testing-Overview)
     - [Running Node Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
   - Releasing
     - [Performing a Release](https://github.com/RohanNagar/thunder/wiki/Performing-a-Release)
+  - Deployment
+    - [Deployment Steps](https://github.com/RohanNagar/thunder/wiki/Deployment-Steps)
+    - [Deploying on Azure](https://github.com/RohanNagar/thunder/wiki/Deploy-on-Azure)
 - Client Libraries
   - [Java Client](https://github.com/RohanNagar/thunder/wiki/Using-the-Java-Client)
   - [JavaScript Client](https://github.com/RohanNagar/thunder-client-js)
