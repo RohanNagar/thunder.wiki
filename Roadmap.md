@@ -1,12 +1,12 @@
 ## v2.0.0
 - [x] Make User object general
-- [ ] More User object tests
+- [ ] More User object tests **[Up Next - Rohan]**
 - [ ] Fix config syntax style
 - [ ] Dropwizard validation
 - [ ] Property validation
-- [ ] HTTPS support
+- [ ] HTTPS support **[Up Next - Nick]**
 - [ ] Upgrade JUnit version to v5
-- [ ] Customizable HTML templates
+- [ ] Customizable HTML templates **[In Progress]**
 - [ ] Ability to turn on or off email verification
 - [ ] Customizable email messages
 - [ ] Publish JavaDocs
