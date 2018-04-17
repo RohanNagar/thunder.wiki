@@ -1,6 +1,34 @@
 ## v2.0.0 [Upcoming]
 
-No changes yet.
+#### Features
+* ⚠️ General User object
+  * `PilotUser` has been renamed to `User`
+  * The user object now has an expandable map of properties, so the user JSON is no longer confined to what is defined in the code.
+
+    Example of new User object:
+    ```json
+    {
+      "email" : {
+        "address" : "test@test.com",
+        "verified" : "true",
+        "verificationToken" : "hashToken"
+      },
+      "password" : "12345",
+      "properties" : {
+        "stringProperty" : "myUserObject",
+        "integerProperty": 1000,
+        "listsShouldWorkToo": ["hello", "world"]
+      }
+    }
+    ```
+  * This applies to **ALL** `/user` methods: `GET`, `POST`, `PUT`, `DELETE` and **ALL** `/verify` methods: `GET`, `POST`
+
+#### Client
+* ⚠️ `PilotUser` renamed to `User` and object definition changed. See the `Features` section above for more information.
+
+#### Dependency Upgrades
+* None yet
+
 
 ## v1.2.0
 
