@@ -1,8 +1,9 @@
 ## v2.0.0
 - [x] Make User object general
 - [ ] More User object tests
+- [ ] Fix config syntax style
 - [ ] Dropwizard validation
-- [ ] Property Validation
+- [ ] Property validation
 - [ ] Upgrade JUnit version to v5
 - [ ] Customizable HTML templates
 - [ ] Ability to turn on or off email verification
@@ -19,7 +20,8 @@
 - [ ] Deploy v2.1.0!
 
 ## Misc
-- [ ] Build webpage that will act as a portal and allow for customization (User sign up, billing, dashboard)
+- [ ] Build `thunder-manager` to automate Thunder depolyments
+- [ ] Build `thunder-portal` that will allow for sign-ups, deployment, and customization (+ billing, dashboard)
 
 ### Eventual Desired Configuration Layout:
 
