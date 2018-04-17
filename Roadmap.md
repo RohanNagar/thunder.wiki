@@ -12,6 +12,7 @@
 - [ ] Publish JavaDocs
 - [ ] Create template/script that can create a K8s cluster
 - [ ] Set up pipeline to deploy Thunder to existing K8s cluster
+- [ ] Publish client library on Maven Central
 - [ ] Update documentation everywhere
 - [ ] Deploy v2.0.0!
 
