@@ -1,8 +1,8 @@
 ## v2.0.0
 - [x] Make User object general
-- [ ] More User object tests **[Up Next - Rohan]**
-- [ ] Fix config syntax style
-- [ ] Dropwizard validation
+- [x] More User object tests
+- [x] Fix config syntax style
+- [ ] Dropwizard validation **[Up Next - Rohan]**
 - [ ] Property validation
 - [ ] HTTPS support **[Up Next - Nick]**
 - [ ] Upgrade JUnit version to v5
