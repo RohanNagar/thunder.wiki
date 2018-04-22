@@ -3,17 +3,18 @@
 - [x] More User object tests
 - [x] Fix config syntax style
 - [ ] Dropwizard validation
-- [ ] Property validation **[Up Next - Rohan]**
+- [x] Property validation
 - [ ] HTTPS support **[In Progress]**
 - [ ] Upgrade JUnit version to v5
 - [x] Customizable HTML templates
 - [ ] Ability to turn on or off email verification
-- [ ] Customizable email messages
+- [x] Customizable email messages
 - [ ] Publish JavaDocs
 - [ ] Create template/script that can create a K8s cluster
 - [ ] Set up pipeline to deploy Thunder to existing K8s cluster
 - [ ] Publish client library on Maven Central
 - [ ] Update documentation everywhere
+- [ ] Include dynamic URLs in email messages
 - [ ] Deploy v2.0.0!
 
 ## v2.1.0
