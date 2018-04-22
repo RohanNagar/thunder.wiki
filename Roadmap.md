@@ -4,9 +4,9 @@
 - [x] Fix config syntax style
 - [ ] Dropwizard validation
 - [ ] Property validation **[Up Next - Rohan]**
-- [ ] HTTPS support **[Up Next - Nick]**
+- [ ] HTTPS support **[In Progress]**
 - [ ] Upgrade JUnit version to v5
-- [ ] Customizable HTML templates **[In Progress]**
+- [x] Customizable HTML templates
 - [ ] Ability to turn on or off email verification
 - [ ] Customizable email messages
 - [ ] Publish JavaDocs
