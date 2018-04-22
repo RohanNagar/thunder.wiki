@@ -9,6 +9,7 @@
   - Development & Testing
     - [Testing Overview](https://github.com/RohanNagar/thunder/wiki/Testing-Overview)
     - [Running Node Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
+    - [Supporting HTTPS](https://github.com/RohanNagar/thunder/wiki/supporting-https)
   - Releasing
     - [Performing a Release](https://github.com/RohanNagar/thunder/wiki/Performing-a-Release)
   - Deployment
