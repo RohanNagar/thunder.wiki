@@ -39,7 +39,10 @@
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.311 -> 1.11.315
-
+* `maven-shade-plugin` 2.3 -> 3.1.1
+* `mockito` 2.18.0 -> 2.18.3
+* _Node.js (DevOps) Dependencies:_
+  * _`aws-sdk` 2.224.1 -> 2.226.1_
 
 ## v1.2.0
 
