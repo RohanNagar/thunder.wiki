@@ -22,12 +22,23 @@
     }
     ```
   * This applies to **ALL** `/user` methods: `GET`, `POST`, `PUT`, `DELETE` and **ALL** `/verify` methods: `GET`, `POST`
+* Property Validation
+  * Additional properties defined in the `User` JSON can be validated on `POST` and `PUT`. Simply define the `properties` in the configuration, and they will be automatically validated. To disable validation, do not include `properties` in the configuration.
+
+    Example:
+    ```yaml
+    properties:
+      - name: myFirstProperty
+        type: string
+      - name: mySecondProperty
+        type: list
+    ```
 
 #### Client
 * ⚠️ `PilotUser` renamed to `User` and object definition changed. See the `Features` section above for more information.
 
 #### Dependency Upgrades
-* None yet
+* `aws-java-sdk` 1.11.311 -> 1.11.315
 
 
 ## v1.2.0
