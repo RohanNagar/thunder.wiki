@@ -28,7 +28,7 @@
         - EmailConfiguration, EmailModule, EmailException
         - EmailService [Make this an interface]
         - **ses**
-          - SesEmailServer [Implementation of EmailService for SES]
+          - SesEmailService [Implementation of EmailService for SES]
         - **other email providers**
       - **resources**
         - UserResource
