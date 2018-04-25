@@ -23,7 +23,8 @@
     ```
   * This applies to **ALL** `/user` methods: `GET`, `POST`, `PUT`, `DELETE` and **ALL** `/verify` methods: `GET`, `POST`
 * Property Validation
-  * Additional properties defined in the `User` JSON can be validated on `POST` and `PUT`. Simply define the `properties` in the configuration, and they will be automatically validated. To disable validation, do not include `properties` in the configuration.
+  
+  Additional properties defined in the `User` JSON can be validated on `POST` and `PUT`. Simply define the `properties` in the configuration, and they will be automatically validated. To disable validation, do not include `properties` in the configuration.
 
     Example:
     ```yaml
@@ -34,8 +35,26 @@
         type: list
     ```
 
+  Supported property types are: `string`, `integer`, `double`, `boolean`, `list`, and `map`.
+
+* Custom HTML Pages and Email Messages
+
+  Use your own HTML pages or email message bodies! Default ones are provided, but you can specify your own:
+    ```yaml
+    email:
+      successHtml: /path/to/success.html
+      verificationHtml: /path/to/verification.html
+      verificationText: /path/to/verification.txt
+    ```
+
+#### Changes to Existing Features
+* All configuration options that used hyphens now are camel-case. For example, `table-name` has become `tableName`
+
 #### Client
 * ⚠️ `PilotUser` renamed to `User` and object definition changed. See the `Features` section above for more information.
+
+#### Code Organization (Internal)
+* Refactored `UsersDao` to be an `interface` and changed the existing DynamoDB DAO to implement that interface as `DynamoDbUsersDao`
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.311 -> 1.11.315
