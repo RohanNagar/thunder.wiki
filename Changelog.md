@@ -60,8 +60,9 @@
 * `aws-java-sdk` 1.11.311 -> 1.11.315
 * `maven-shade-plugin` 2.3 -> 3.1.1
 * `mockito` 2.18.0 -> 2.18.3
+* `thunder-client` 0.1.0 -> 0.2.0
 * _Node.js (DevOps) Dependencies:_
-  * _`aws-sdk` 2.224.1 -> 2.226.1_
+  * _`aws-sdk` 2.224.1 -> 2.229.1_
 
 ## v1.2.0
 
