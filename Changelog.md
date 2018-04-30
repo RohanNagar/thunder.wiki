@@ -57,7 +57,7 @@
 * Refactored `UsersDao` to be an `interface` and changed the existing DynamoDB DAO to implement that interface as `DynamoDbUsersDao`
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.311 -> 1.11.315
+* `aws-java-sdk` 1.11.311 -> 1.11.319
 * `maven-shade-plugin` 2.3 -> 3.1.1
 * `mockito` 2.18.0 -> 2.18.3
 * `thunder-client` 0.1.0 -> 0.2.0
