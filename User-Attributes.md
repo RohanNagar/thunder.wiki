@@ -5,11 +5,7 @@ Each user stored and retrieved by Thunder will have the following attributes.
 
 - `password` The user's password as a string. This is always required, and will always be passed around as a hashed version of the actual password. The only time the password should be plain text is when the user types it in right before it gets hashed.
 
-- `facebookAccessToken` A string representing the access token for the user's Facebook account. This can be null if the user has not authorized the client application to use their Facebook account.
-
-- `twitterAccessToken` A string representing the the access token for the user's Twitter account. This can be null if the user has not authorized the client application to use their Twitter account.
-
-- `twitterAccessSecret` A string representing the access secret for the user's Twitter account. Twitter requires both the access token and the access secret when making API calls on the user's behalf. This can be null if the user has not authorized the client application to use their Twitter account.
+- `properties` A map of additional user properties. These can be anything you wish, using a `String` as the identifier and any object type as the value. Properties can be validated on `POST`/`PUT` by [enabling property validation](https://github.com/RohanNagar/thunder/wiki/Configuration-Options#property-validation).
 
 ## Extra Attributes
 In addition, Thunder stores metadata informational attributes about each user.
