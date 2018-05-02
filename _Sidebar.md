@@ -3,6 +3,7 @@
 - User Documentation
   - [User Attributes](https://github.com/RohanNagar/thunder/wiki/User-Attributes)
   - [Configuration Options](https://github.com/RohanNagar/thunder/wiki/Configuration-Options)
+    - [Email Verification](https://github.com/RohanNagar/thunder/wiki/Email-Verification)
   - [Using HTTPS](https://github.com/RohanNagar/thunder/wiki/supporting-https)
   - Deployment
     - [Deployment Steps](https://github.com/RohanNagar/thunder/wiki/Deployment-Steps)
