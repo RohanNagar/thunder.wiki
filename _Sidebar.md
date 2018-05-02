@@ -1,21 +1,21 @@
 - [Home](https://github.com/RohanNagar/thunder/wiki)
 - [Changelog](https://github.com/RohanNagar/thunder/wiki/Changelog)
-- Application Architecture
-  - [Roadmap](https://github.com/RohanNagar/thunder/wiki/Roadmap)
+- User Documentation
   - [User Attributes](https://github.com/RohanNagar/thunder/wiki/User-Attributes)
-- Infrastructure
+  - [Configuration Options](https://github.com/RohanNagar/thunder/wiki/Configuration-Options)
+  - [Using HTTPS](https://github.com/RohanNagar/thunder/wiki/supporting-https)
+  - Deployment
+    - [Deployment Steps](https://github.com/RohanNagar/thunder/wiki/Deployment-Steps)
+    - [Deploying on Azure](https://github.com/RohanNagar/thunder/wiki/Deploy-on-Azure)
+  - Client Libraries
+    - [Java Client](https://github.com/RohanNagar/thunder/wiki/Using-the-Java-Client)
+    - [JavaScript Client](https://github.com/RohanNagar/thunder-client-js)
+- Architecture & Infrastructure
+  - [Roadmap](https://github.com/RohanNagar/thunder/wiki/Roadmap)
   - [Technology Stack](https://github.com/RohanNagar/thunder/wiki/Technology-Stack)
 - Developer Guides
   - Development & Testing
     - [Testing Overview](https://github.com/RohanNagar/thunder/wiki/Testing-Overview)
     - [Running Node Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
-    - [Supporting HTTPS](https://github.com/RohanNagar/thunder/wiki/supporting-https)
-  - [Configuration Options](https://github.com/RohanNagar/thunder/wiki/Configuration-Options)
   - Releasing
     - [Performing a Release](https://github.com/RohanNagar/thunder/wiki/Performing-a-Release)
-  - Deployment
-    - [Deployment Steps](https://github.com/RohanNagar/thunder/wiki/Deployment-Steps)
-    - [Deploying on Azure](https://github.com/RohanNagar/thunder/wiki/Deploy-on-Azure)
-- Client Libraries
-  - [Java Client](https://github.com/RohanNagar/thunder/wiki/Using-the-Java-Client)
-  - [JavaScript Client](https://github.com/RohanNagar/thunder-client-js)
