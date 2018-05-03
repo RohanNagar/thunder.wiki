@@ -1,9 +1,8 @@
 ## v2.0.0 [Upcoming]
 
 #### Features
-* ⚠️ General User object
-  * `PilotUser` has been renamed to `User`
-  * The user object now has an expandable map of properties, so the user JSON is no longer confined to what is defined in the code.
+* ⚠️ `PilotUser` has been renamed to `User`
+* ⚠️ The user object now has an expandable map of properties, so the user JSON is no longer confined to what is defined in the code.
 
     Example of new User object:
     ```json
@@ -17,11 +16,12 @@
       "properties" : {
         "stringProperty" : "myUserObject",
         "integerProperty": 1000,
-        "listsShouldWorkToo": ["hello", "world"]
+        "listsWorkToo": ["hello", "world"]
       }
     }
     ```
-  * This applies to **ALL** `/user` methods: `GET`, `POST`, `PUT`, `DELETE` and **ALL** `/verify` methods: `GET`, `POST`
+  This applies to **ALL** `/user` methods: `GET`, `POST`, `PUT`, `DELETE` and **ALL** `/verify` methods: `GET`, `POST`
+
 * Property Validation
   
   Additional properties defined in the `User` JSON can be validated on `POST` and `PUT`. Simply define the `properties` in the configuration, and they will be automatically validated. To disable validation, do not include `properties` in the configuration.
