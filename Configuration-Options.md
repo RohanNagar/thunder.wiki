@@ -8,6 +8,8 @@ Thunder is highly configurable to fit your needs. This page serves as an extensi
 
 ## DynamoDB
 
+This configuration object is **REQUIRED**.
+
 ```yaml
 dynamo:
   endpoint:
@@ -22,6 +24,8 @@ dynamo:
 |tableName|**REQUIRED**|The name of the DynamoDB table.|
 
 ## SES
+
+This configuration object is **REQUIRED**.
 
 ```yaml
 ses:
@@ -44,7 +48,9 @@ ses:
 
 ## Basic Authentication Keys
 
-This is a list of approved keys that can access resources in `UserResource`. At least one key is **REQUIRED**.
+This configuration object is **REQUIRED**.
+
+This is a list of approved keys that can access resource methods on `/users` and `POST` `/verify`. At least one key is **REQUIRED**.
 
 ```yaml
 approvedKeys:
@@ -58,6 +64,8 @@ approvedKeys:
 |secret|**REQUIRED**|The secret of the approved application (basic authentication password).|
 
 ## Property Validation
+
+This configuration object is **OPTIONAL**.
 
 This is a list of additional user properties to be validated on `POST` or `PUT` calls to `/users`. The default is no validation if `properties` is not defined.
 
