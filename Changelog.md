@@ -58,6 +58,9 @@
 #### Code Organization (Internal)
 * Refactored `UsersDao` to be an `interface` and changed the existing DynamoDB DAO to implement that interface as `DynamoDbUsersDao`
 
+#### DevOps
+* Multiple custom issue templates added for creating new Github issues
+
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.311 -> 1.11.319
 * `maven-shade-plugin` 2.3 -> 3.1.1
