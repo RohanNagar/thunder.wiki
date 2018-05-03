@@ -2,7 +2,7 @@
 - [x] Make User object general
 - [x] More User object tests
 - [x] Fix config syntax style
-- [ ] Dropwizard validation
+- [ ] Move validation to single class
 - [x] Property validation
 - [ ] HTTPS support **[In Progress]**
 - [ ] Upgrade JUnit version to v5
