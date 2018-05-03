@@ -14,7 +14,7 @@
 - [ ] Set up pipeline to deploy Thunder to existing K8s cluster
 - [ ] Publish client library on Maven Central
 - [ ] Update documentation everywhere
-- [ ] Include dynamic URLs in email messages
+- [x] Include dynamic URLs in email messages
 - [ ] Deploy v2.0.0!
 
 ## v2.1.0
