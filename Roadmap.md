@@ -15,6 +15,7 @@
 - [ ] Publish client library on Maven Central
 - [ ] Update documentation everywhere
 - [x] Include dynamic URLs in email messages
+- [ ] Configuration option for URL placeholder in custom HTML
 - [ ] Deploy v2.0.0!
 
 ## v2.1.0
