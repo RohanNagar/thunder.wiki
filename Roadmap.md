@@ -28,34 +28,38 @@
 - [ ] Build `thunder-manager` to automate Thunder depolyments
 - [ ] Build `thunder-portal` that will allow for sign-ups, deployment, and customization (+ billing, dashboard)
 
-### Eventual Desired Configuration Layout:
+### Eventual (End Goal) Desired Configuration Layout:
 
 ```yaml
-# Additional user properties
-propertyValidation: true
+# Property validation
 properties:
-  - name: facebookAccessToken
-    type: string
+  - name: myProperty
+    type: [string|integer|boolean|double|list|map|object]
 
-# Enable or disable email verification
-emailVerification: false
+# Email verification
+email:
+  enabled: [true|false]
+  provider: [ses|custom]
+  endpoint:
+  region:
+  from:
+  messageOptions:
+    successHtml:
+    verificationHtml:
+    verificationText:
+    urlPlaceholder:
 
-# Information to access DynamoDB
-dynamo:
+# Database information
+database:
+  provider: [dynamo|cosmos|google]
   endpoint:
   region:
   tableName:
 
-# Information to access SES
-ses:
-  endpoint:
-  region:
-  from: noreply@sanctionco.com
-
-# Approved Application Authentication Credentials
+# Approved auth credentials
 approvedKeys:
-  - application: lightning
-    secret: secret
+  - application:
+    secret:
 
 # Server configuration
 server:
