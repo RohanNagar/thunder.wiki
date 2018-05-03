@@ -47,6 +47,8 @@
       verificationText: /path/to/verification.txt
     ```
 
+  If you specify your own, in order to insert the verification URL into the email you **must** use `CODEGEN-URL` in the places where you want the URL to be. On each `POST` `/verify` request, the correct URL will be generated and a String replacement will replace the `CODEGEN-URL` with the correct URL before sending the message.
+
 #### Changes to Existing Features
 * All configuration options that used hyphens now are camel-case. For example, `table-name` has become `tableName`
 
