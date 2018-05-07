@@ -11,10 +11,6 @@
   - Client Libraries
     - [Java Client](https://github.com/RohanNagar/thunder/wiki/Using-the-Java-Client)
     - [JavaScript Client](https://github.com/RohanNagar/thunder-client-js)
-  - JavaDoc Format
-    - Class
-    - Method
-    - Variable
 - Architecture & Infrastructure
   - [Roadmap](https://github.com/RohanNagar/thunder/wiki/Roadmap)
   - [Technology Stack](https://github.com/RohanNagar/thunder/wiki/Technology-Stack)
@@ -22,5 +18,9 @@
   - Development & Testing
     - [Testing Overview](https://github.com/RohanNagar/thunder/wiki/Testing-Overview)
     - [Running Node Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
+  - Javadoc Format
+    - Class
+    - Method
+    - Variable
   - Releasing
     - [Performing a Release](https://github.com/RohanNagar/thunder/wiki/Performing-a-Release)
