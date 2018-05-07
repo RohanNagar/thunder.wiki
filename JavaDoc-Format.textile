@@ -1,1 +1,0 @@
-JavaDocs can be very subjective when it comes to how they should be formatted. Different formatting styles in a single project can collide and make it harder for a developer to utilize the docs in a productive way. Here we will talk about the structure and content of a JavaDoc for any class in the Thunder project.
