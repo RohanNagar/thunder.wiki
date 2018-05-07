@@ -11,7 +11,7 @@
   - Client Libraries
     - [Java Client](https://github.com/RohanNagar/thunder/wiki/Using-the-Java-Client)
     - [JavaScript Client](https://github.com/RohanNagar/thunder-client-js)
-  - JavaDoc Format
+  - [JavaDoc Format](https://github.com/RohanNagar/thunder/wiki/JavaDoc-Format)
     - Class
     - Method
     - Variable
