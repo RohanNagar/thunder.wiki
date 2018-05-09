@@ -66,6 +66,7 @@
 * `checkstyle` 8.9 -> 8.10
 * `dagger` 2.15 -> 2.16
 * `dropwizard` 1.3.1 -> 1.3.2
+* `junit` 4.12 -> 5.2.0
 * `maven-shade-plugin` 2.3 -> 3.1.1
 * `mockito` 2.18.0 -> 2.18.3
 * `thunder-client` 0.1.0 -> 0.2.0
