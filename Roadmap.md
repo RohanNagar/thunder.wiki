@@ -5,9 +5,10 @@
 - [ ] Move validation to single class
 - [x] Property validation
 - [ ] HTTPS support **[In Progress]**
-- [ ] Upgrade JUnit version to v5
+- [x] Upgrade JUnit version to v5
 - [x] Customizable HTML templates
 - [ ] Ability to turn on or off email verification
+- [ ] Customizable email subject
 - [x] Customizable email messages
 - [ ] Publish JavaDocs
 - [ ] Create template/script that can create a K8s cluster
