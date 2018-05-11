@@ -5,8 +5,8 @@ The Thunder Management API (tentatively named `cube` - comes from merging `cloud
 ## Requirements
 
 ### Users
-* Cube will use Thunder to hold User information. Thunder should run on Thunder!
-* The user object should have properties to keep track of which deployments are theirs and billing information.
+* Cube will use Thunder to hold User information. Why offer our product if we don't trust it ourselves? 😄
+* The user object should have properties to keep track of which deployments are theirs and their billing information.
 
 ### Additional Database
 * May need to be a separate database to store deployment information
