@@ -2,10 +2,10 @@
 
 ### Homepage
 * The homepage should be landing page with information about Thunder, and the option to sign in to the portal in the top right. I envision it looking something like [this](https://dependabot.com/).
-* The homepage should have a `Sign Up` button in the top right.
+* The homepage should have a `Log In` button in the top right.
 
-### Sign Up
-* On clicking `Sign Up`, the user can sign in with email address or Github, or sign up for a new account.
+### Log In
+* On clicking `Log In`, the user can login with email address or Github, or sign up for a new account.
 * The user can sign up using email address or Github if they don't have an account.
 
 ### Portal Homepage
