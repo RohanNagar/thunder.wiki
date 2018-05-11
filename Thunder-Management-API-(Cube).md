@@ -8,11 +8,22 @@ The Thunder Management API (tentatively named `cube` - comes from merging `cloud
 * Cube will use Thunder to hold User information. Thunder should run on Thunder!
 * The user object should have properties to keep track of which deployments are theirs and billing information.
 
-### Deployments
+### Additional Database
 * May need to be a separate database to store deployment information
+
+### Funtionality
+* Keep track of User and Deployment relationships
+* Keep track of deployment configurations
+* Be able to deploy Thunder into Kubernetes clusters across AWS, Azure, GCP
+* Be able to monitor Thunder deployments
+* Be able to perform updates when configuration changes
+* Be able to perform updates when a new version of Thunder is released
 
 ### API
 * Should be able to call Cube's Thunder instance to get user information
 * Call Cube's API to get:
   * billing information
   * detailed information about a deployment
+* Call Cube's API to create a new deployment
+* Update an existing deployment
+* Delete a deployment
