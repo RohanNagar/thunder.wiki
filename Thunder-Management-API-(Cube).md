@@ -1,4 +1,4 @@
-The Thunder Management API (tentatively named `cube` - comed from merging `cloud` and `kube`) will be responsible for managing Thunder as a Service. It should be aware of users of Thunder and their deployments of Thunder across multiple cloud providers (AWS, Azure, GCP).
+The Thunder Management API (tentatively named `cube` - comes from merging `cloud` and `kube`) will be responsible for managing Thunder as a Service. It should be aware of users of Thunder and their deployments of Thunder across multiple cloud providers (AWS, Azure, GCP).
 
 **TODO** Research to see if some of this functionality already exists.
 
