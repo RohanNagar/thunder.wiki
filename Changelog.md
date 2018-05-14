@@ -53,7 +53,7 @@
   On each `POST` `/verify` request, a verification URL will be generated for the specific user and a String replacement will replace the `urlPlaceholderString` with the correct URL before sending the message. The default placeholder string is `CODEGEN-URL`.
 
 #### Changes to Existing Features
-* All configuration options that used hyphens now are camel-case. For example, `table-name` has become `tableName`
+* ⚠️ All configuration options that used hyphens now are camel-case. For example, `table-name` has become `tableName`
 
 #### Client
 * ⚠️ `PilotUser` renamed to `User` and object definition changed. See the `Features` section above for more information.
