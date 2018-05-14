@@ -37,17 +37,20 @@
 
   Supported property types are: `string`, `integer`, `double`, `boolean`, `list`, and `map`.
 
-* Custom HTML Pages and Email Messages
+* More Email Configuration Options
 
-  Use your own HTML pages or email message bodies! Default ones are provided, but you can specify your own:
+  Use your own HTML pages or email message bodies, or use a custom subject line! Default ones are provided, but you can specify your own:
     ```yaml
     email:
-      successHtml: /path/to/success.html
-      verificationHtml: /path/to/verification.html
-      verificationText: /path/to/verification.txt
+      messageOptions:
+        subject: Welcome to My App
+        bodyHtmlFilePath: /path/to/verification.html
+        bodyTextFilePath: /path/to/verification.txt
+        urlPlaceholderString: PLACEHOLDER
+        successHtmlFilePath: /path/to/success.html
     ```
 
-  If you specify your own, in order to insert the verification URL into the email you **must** use `CODEGEN-URL` in the places where you want the URL to be. On each `POST` `/verify` request, the correct URL will be generated and a String replacement will replace the `CODEGEN-URL` with the correct URL before sending the message.
+  On each `POST` `/verify` request, a verification URL will be generated for the specific user and a String replacement will replace the `urlPlaceholderString` with the correct URL before sending the message. The default placeholder string is `CODEGEN-URL`.
 
 #### Changes to Existing Features
 * All configuration options that used hyphens now are camel-case. For example, `table-name` has become `tableName`
@@ -62,7 +65,7 @@
 * Multiple custom issue templates added for creating new Github issues
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.311 -> 1.11.323
+* `aws-java-sdk` 1.11.311 -> 1.11.328
 * `checkstyle` 8.9 -> 8.10
 * `dagger` 2.15 -> 2.16
 * `dropwizard` 1.3.1 -> 1.3.2
@@ -71,7 +74,7 @@
 * `mockito` 2.18.0 -> 2.18.3
 * `thunder-client` 0.1.0 -> 0.2.0
 * _Node.js (DevOps) Dependencies:_
-  * _`aws-sdk` 2.224.1 -> 2.233.1_
+  * _`aws-sdk` 2.224.1 -> 2.238.1_
 
 ## v1.2.0
 
