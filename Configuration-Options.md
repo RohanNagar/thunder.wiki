@@ -32,9 +32,12 @@ ses:
   endpoint:
   region:
   fromAddress:
-  successHtml:
-  verificationHtml:
-  verificationText:
+  messageOptions:
+    subject:
+    bodyHtmlFilePath:
+    bodyTextFilePath:
+    urlPlaceholderString:
+    successHtmlFilePath:
 ```
 
 |Name|Default|Description|
@@ -42,9 +45,26 @@ ses:
 |endpoint|**REQUIRED**|The endpoint used to access Amazon SES.|
 |region|**REQUIRED**|The AWS region to use SES in.|
 |fromAddress|**REQUIRED**|The address to send emails from.|
+|messageOptions|null|See [below](#message-options). If `null`, default options are used.|
+
+### Message Options
+
+```yaml
+messageOptions:
+  subject:
+  bodyHtmlFilePath:
+  bodyTextFilePath:
+  urlPlaceholderString:
+  successHtmlFilePath:
+```
+
+|Name|Default|Description|
+|:---:|:---:|:---:|
+|subject|`"Account Verification"`|The subject line for the email to be sent.
+|bodyHtmlFilePath|null|The path to the HTML to include in the verification email body. If `null`, then a default body is used.|
+|bodyTextFilePath|null|The path to the text to include in the verification email body. If `null`, then a default body is used.|
+|urlPlaceholderString|`CODEGEN-URL`|The string contained in the body files that should be replaced with a per-user account verification URL.|
 |successHtml|null|The path to the HTML page to show users when they have successfully verified their email address. If `null`, then a default page is shown.|
-|verificationHtml|null|The path to the HTML to include in the verification email body. If `null`, then a default body is used.|
-|verificationText|null|The path to the text to include in the verification email body. If `null`, then a default body is used.|
 
 ## Basic Authentication Keys
 
