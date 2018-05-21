@@ -65,7 +65,7 @@
 * Multiple custom issue templates added for creating new Github issues
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.311 -> 1.11.328
+* `aws-java-sdk` 1.11.311 -> 1.11.333
 * `checkstyle` 8.9 -> 8.10
 * `dagger` 2.15 -> 2.16
 * `dropwizard` 1.3.1 -> 1.3.2
@@ -74,7 +74,8 @@
 * `mockito` 2.18.0 -> 2.18.3
 * `thunder-client` 0.1.0 -> 0.2.0
 * _Node.js (DevOps) Dependencies:_
-  * _`aws-sdk` 2.224.1 -> 2.238.1_
+  * _`async` 2.6.0 -> 2.6.1_
+  * _`aws-sdk` 2.238.1 -> 2.243.1_
 
 ## v1.2.0
 
