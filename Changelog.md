@@ -60,13 +60,14 @@
 
 #### Code Organization (Internal)
 * Refactored `UsersDao` to be an `interface` and changed the existing DynamoDB DAO to implement that interface as `DynamoDbUsersDao`
+* Moved all request validation to separate class
 
 #### DevOps
 * Multiple custom issue templates added for creating new Github issues
 * Enforce Javadoc on class definitions
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.311 -> 1.11.337
+* `aws-java-sdk` 1.11.311 -> 1.11.340
 * `checkstyle` 8.9 -> 8.10.1
 * `dagger` 2.15 -> 2.16
 * `dropwizard` 1.3.1 -> 1.3.2
@@ -76,7 +77,7 @@
 * `thunder-client` 0.1.0 -> 0.2.0
 * _Node.js (DevOps) Dependencies:_
   * _`async` 2.6.0 -> 2.6.1_
-  * _`aws-sdk` 2.238.1 -> 2.247.1_
+  * _`aws-sdk` 2.238.1 -> 2.250.1_
 
 ## v1.2.0
 
