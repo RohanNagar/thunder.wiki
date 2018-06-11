@@ -19,6 +19,7 @@
     - [Testing Overview](https://github.com/RohanNagar/thunder/wiki/Testing-Overview)
     - [Running Node Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
   - Javadoc Format
+    - Formatting Overview
     - Class
     - Method
     - Variable
