@@ -2,13 +2,13 @@
 - [x] Make User object general
 - [x] More User object tests
 - [x] Fix config syntax style
-- [ ] Move validation to single class
+- [ ] Move validation to single class **[In Progress]**
 - [x] Property validation
 - [ ] HTTPS support **[In Progress]**
 - [x] Upgrade JUnit version to v5
 - [x] Customizable HTML templates
 - [ ] Ability to turn on or off email verification
-- [ ] Customizable email subject
+- [x] Customizable email subject
 - [x] Customizable email messages
 - [ ] Publish JavaDocs
 - [ ] Create template/script that can create a K8s cluster
@@ -16,7 +16,7 @@
 - [ ] Publish client library on Maven Central
 - [ ] Update documentation everywhere
 - [x] Include dynamic URLs in email messages
-- [ ] Configuration option for URL placeholder in custom HTML
+- [x] Configuration option for URL placeholder in custom HTML
 - [ ] Deploy v2.0.0!
 
 ## v2.1.0
