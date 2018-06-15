@@ -8,7 +8,7 @@ This page documents each of the available endpoints and what options exist.
 - [Verify User](#get-1)
 - [Get Verification Success Page](#get-2)
 
-# `/users`
+## `/users`
 
 ### `POST`
   
@@ -171,7 +171,7 @@ Deletes a user from the database. The response contains the deleted object.
   ```
 <hr>
 
-# `/verify`
+## `/verify`
 
 ### `POST`
 
@@ -206,7 +206,7 @@ updated to include a unique verification token that is sent along with the email
   ```
 <hr>
 
-### `GET` `/verify?email=sampleuser@sanctionco.com&token=12345&response_type=json`
+### `GET`
 
 A GET request sent to the verify endpoint is used to verify a user email. Typically, the user will click on this
 link in their email to verify their account. Upon verification, the user object in the database will be updated to
@@ -241,7 +241,9 @@ indicate that the email address is verified.
   ```
 <hr>
 
-### `GET` `/verify/success`
+## `/verify/success`
+
+### `GET`
 
 This GET request will return an HTML success page that is shown after a user successfully verifies
 their account. `GET /verify` will redirect to this URL if the `response_type` query parameter
