@@ -1,6 +1,7 @@
 - [Home](https://github.com/RohanNagar/thunder/wiki)
 - [Changelog](https://github.com/RohanNagar/thunder/wiki/Changelog)
 - User Documentation
+  - [Endpoints](https://github.com/RohanNagar/thunder/wiki/Endpoints)
   - [User Attributes](https://github.com/RohanNagar/thunder/wiki/User-Attributes)
   - [Configuration Options](https://github.com/RohanNagar/thunder/wiki/Configuration-Options)
     - [Email Verification](https://github.com/RohanNagar/thunder/wiki/Email-Verification)
