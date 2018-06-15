@@ -169,7 +169,6 @@ Deletes a user from the database. The response contains the deleted object.
     }
   }
   ```
-<hr>
 
 ## `/verify`
 
@@ -239,7 +238,6 @@ indicate that the email address is verified.
     }
   }
   ```
-<hr>
 
 ## `/verify/success`
 
