@@ -37,6 +37,7 @@ Currently, there is a comprehensive integration testing script and a script to r
   - [Get User](#get-user)
   - [Update User](#update-user)
   - [Delete User](#delete-user)
+- [HTTPie Commands](#httpie-commands)
 
 ### JSON File
 
@@ -113,3 +114,13 @@ To delete a user, you must supply the email and password of the user to delete a
 ```bash
 $ node scripts/src/run-thunder-command.js -e <endpoint> -a <auth> -vb delete <email> <password>
 ```
+
+### HTTPie Commands
+
+Alternatively, you can run the commands using [HTTPie](https://github.com/jkbrzt/httpie) to test each of the available endpoints.
+Simply replace the brackets with the appropriate information and run the command via the command line.
+
+- `http -a {application}:{secret} GET localhost:8080/users?email={email} password:{password}`
+- `http -a {application}:{secret} POST localhost:8080/users < {filename}`
+- `http -a {application}:{secret} PUT localhost:8080/users < {filename} password:{password}`
+- `http -a {application}:{secret} DELETE localhost:8080/users?email={email} password:{password}`
