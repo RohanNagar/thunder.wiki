@@ -67,17 +67,19 @@
 * Enforce Javadoc on class definitions
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.311 -> 1.11.344
+* `aws-java-sdk` 1.11.311 -> 1.11.349
 * `checkstyle` 8.9 -> 8.10.1
 * `dagger` 2.15 -> 2.16
-* `dropwizard` 1.3.1 -> 1.3.3
+* `dropwizard` 1.3.1 -> 1.3.4
+* `jackson-api` 2.9.5 -> 2.9.6
 * `junit` 4.12 -> 5.2.0
 * `maven-shade-plugin` 2.3 -> 3.1.1
+* `maven-surefire-plugin` 2.21.0 -> 2.22.0
 * `mockito` 2.18.0 -> 2.18.3
 * `thunder-client` 0.1.0 -> 0.2.0
 * _Node.js (DevOps) Dependencies:_
   * _`async` 2.6.0 -> 2.6.1_
-  * _`aws-sdk` 2.238.1 -> 2.256.1_
+  * _`aws-sdk` 2.238.1 -> 2.259.1_
 
 ## v1.2.0
 
