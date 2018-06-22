@@ -1,6 +1,6 @@
 - [Home](https://github.com/RohanNagar/thunder/wiki)
 - [Changelog](https://github.com/RohanNagar/thunder/wiki/Changelog)
-- User Documentation
+- Documentation
   - [Endpoints](https://github.com/RohanNagar/thunder/wiki/Endpoints)
   - [User Attributes](https://github.com/RohanNagar/thunder/wiki/User-Attributes)
   - [Configuration Options](https://github.com/RohanNagar/thunder/wiki/Configuration-Options)
