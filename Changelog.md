@@ -63,8 +63,10 @@
 * Moved all request validation to separate class
 
 #### DevOps
+* New [logo](https://github.com/RohanNagar/thunder/blob/master/scripts/resources/vertical.png)!
 * Multiple custom issue templates added for creating new Github issues
 * Enforce Javadoc on class definitions
+* Switch to [Codecov](https://codecov.io/gh/RohanNagar/thunder) for coverage reports
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.311 -> 1.11.358
