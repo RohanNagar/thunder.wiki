@@ -81,7 +81,7 @@
 * `thunder-client` 0.1.0 -> 0.2.0
 * _Node.js (DevOps) Dependencies:_
   * _`async` 2.6.0 -> 2.6.1_
-  * _`aws-sdk` 2.238.1 -> 2.270.1_
+  * _`aws-sdk` 2.238.1 -> 2.271.1_
   * _`eslint` 4.19.1 -> 5.1.0_
 
 ## v1.2.0
