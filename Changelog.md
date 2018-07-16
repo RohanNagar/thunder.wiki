@@ -69,7 +69,7 @@
 * Switch to [Codecov](https://codecov.io/gh/RohanNagar/thunder) for coverage reports
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.311 -> 1.11.362
+* `aws-java-sdk` 1.11.311 -> 1.11.368
 * `checkstyle` 8.9 -> 8.11
 * `dagger` 2.15 -> 2.16
 * `dropwizard` 1.3.1 -> 1.3.5
@@ -77,11 +77,11 @@
 * `junit` 4.12 -> 5.2.0
 * `maven-shade-plugin` 2.3 -> 3.1.1
 * `maven-surefire-plugin` 2.21.0 -> 2.22.0
-* `mockito` 2.18.0 -> 2.18.3
+* `mockito` 2.18.0 -> 2.19.1
 * `thunder-client` 0.1.0 -> 0.2.0
 * _Node.js (DevOps) Dependencies:_
   * _`async` 2.6.0 -> 2.6.1_
-  * _`aws-sdk` 2.238.1 -> 2.271.1_
+  * _`aws-sdk` 2.238.1 -> 2.275.1_
   * _`eslint` 4.19.1 -> 5.1.0_
 
 ## v1.2.0
