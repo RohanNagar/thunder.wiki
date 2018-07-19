@@ -21,3 +21,9 @@ $ sudo docker run -it -d \
 --name thunder \
 rohannagar/thunder:test
 ```
+
+Run integration tests:
+
+```bash
+$ node scripts/src/test-runner.js -n
+```
