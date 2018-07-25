@@ -2,7 +2,7 @@
 - [x] Make User object general
 - [x] More User object tests
 - [x] Fix config syntax style
-- [ ] Move validation to single class **[In Progress]**
+- [x] Move validation to single class
 - [x] Property validation
 - [ ] HTTPS support **[In Progress]**
 - [x] Upgrade JUnit version to v5
