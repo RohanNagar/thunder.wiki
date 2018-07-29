@@ -37,6 +37,14 @@
 
   Supported property types are: `string`, `integer`, `double`, `boolean`, `list`, and `map`.
 
+* Optionally Disable Email Verification
+
+  You can now disable email verification if you don't want the endpoints to be active. Simply set the `enabled` option to `false`:
+  ```yaml
+  email:
+    enabled: false
+  ```
+
 * More Email Configuration Options
 
   Use your own HTML pages or email message bodies, or use a custom subject line! Default ones are provided, but you can specify your own:
@@ -54,6 +62,7 @@
 
 #### Changes to Existing Features
 * ⚠️ All configuration options that used hyphens now are camel-case. For example, `table-name` has become `tableName`
+* ⚠️ The `ses` configuration object has been renamed to `email`
 
 #### Client
 * ⚠️ `PilotUser` renamed to `User` and object definition changed. See the `Features` section above for more information.
