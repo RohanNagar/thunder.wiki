@@ -1,7 +1,7 @@
 Thunder is highly configurable to fit your needs. This page serves as an extensive guide to what configuration options are available. If something that you wanted to configure is not available, open an issue to let us know!
 
 - [DynamoDB](#dynamodb)
-- [SES](#ses)
+- [Email](#email)
 - [Basic Authentication Keys](#basic-authentication-keys)
 - [Property Validation](#property-validation)
 - [Dropwizard Configuration](#dropwizard-configuration)
@@ -23,12 +23,13 @@ dynamo:
 |region|**REQUIRED**|The AWS region that the DynamoDB table exists in.|
 |tableName|**REQUIRED**|The name of the DynamoDB table.|
 
-## SES
+## Email
 
 This configuration object is **REQUIRED**.
 
 ```yaml
-ses:
+email:
+  enabled: true
   endpoint:
   region:
   fromAddress:
@@ -42,9 +43,10 @@ ses:
 
 |Name|Default|Description|
 |:---:|:---:|:---:|
-|endpoint|**REQUIRED**|The endpoint used to access Amazon SES.|
-|region|**REQUIRED**|The AWS region to use SES in.|
-|fromAddress|**REQUIRED**|The address to send emails from.|
+|enabled|true|Whether or not to enable the email verification endpoints (`/verify`)|
+|endpoint|**REQUIRED IF ENABLED**|The endpoint used to access Amazon SES.|
+|region|**REQUIRED IF ENABLED**|The AWS region to use SES in.|
+|fromAddress|**REQUIRED IF ENABLED**|The address to send emails from.|
 |messageOptions|null|See [below](#message-options). If `null`, default options are used.|
 
 ### Message Options
