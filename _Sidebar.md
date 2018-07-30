@@ -1,24 +1,24 @@
-- [Home](https://github.com/RohanNagar/thunder/wiki)
-- [Changelog](https://github.com/RohanNagar/thunder/wiki/Changelog)
+- [Home](/RohanNagar/thunder/wiki)
+- [Changelog](/RohanNagar/thunder/wiki/Changelog)
 - Documentation
-  - [Endpoints](https://github.com/RohanNagar/thunder/wiki/Endpoints)
-  - [User Attributes](https://github.com/RohanNagar/thunder/wiki/User-Attributes)
-  - [Configuration Options](https://github.com/RohanNagar/thunder/wiki/Configuration-Options)
-    - [Email Verification](https://github.com/RohanNagar/thunder/wiki/Email-Verification)
-  - [Using HTTPS](https://github.com/RohanNagar/thunder/wiki/supporting-https)
+  - [Endpoints](/RohanNagar/thunder/wiki/Endpoints)
+  - [User Attributes](/RohanNagar/thunder/wiki/User-Attributes)
+  - [Configuration Options](/RohanNagar/thunder/wiki/Configuration-Options)
+    - [Email Verification](/RohanNagar/thunder/wiki/Email-Verification)
+  - [Using HTTPS](/RohanNagar/thunder/wiki/supporting-https)
   - Deployment
-    - [Deployment Steps](https://github.com/RohanNagar/thunder/wiki/Deployment-Steps)
-    - [Deploying on Azure](https://github.com/RohanNagar/thunder/wiki/Deploy-on-Azure)
+    - [Deployment Steps](/RohanNagar/thunder/wiki/Deployment-Steps)
+    - [Deploying on Azure](/RohanNagar/thunder/wiki/Deploy-on-Azure)
   - Client Libraries
-    - [Java Client](https://github.com/RohanNagar/thunder/wiki/Using-the-Java-Client)
-    - [JavaScript Client](https://github.com/RohanNagar/thunder-client-js)
+    - [Java Client](/RohanNagar/thunder/wiki/Using-the-Java-Client)
+    - [JavaScript Client](/RohanNagar/thunder-client-js)
 - Architecture & Infrastructure
-  - [Roadmap](https://github.com/RohanNagar/thunder/wiki/Roadmap)
-  - [Technology Stack](https://github.com/RohanNagar/thunder/wiki/Technology-Stack)
+  - [Roadmap](/RohanNagar/thunder/wiki/Roadmap)
+  - [Technology Stack](/RohanNagar/thunder/wiki/Technology-Stack)
 - Developer Guides
   - Development & Testing
-    - [Testing Overview](https://github.com/RohanNagar/thunder/wiki/Testing-Overview)
-    - [Running Node Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
+    - [Testing Overview](/RohanNagar/thunder/wiki/Testing-Overview)
+    - [Running Node Scripts](/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
     - [Testing the Docker Image](/RohanNagar/thunder/wiki/Testing-Docker-Image)
   - Javadoc Format
     - Formatting Overview
@@ -26,4 +26,4 @@
     - Method
     - Variable
   - Releasing
-    - [Performing a Release](https://github.com/RohanNagar/thunder/wiki/Performing-a-Release)
+    - [Performing a Release](/RohanNagar/thunder/wiki/Performing-a-Release)
