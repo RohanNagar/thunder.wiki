@@ -19,7 +19,7 @@
   - Development & Testing
     - [Testing Overview](https://github.com/RohanNagar/thunder/wiki/Testing-Overview)
     - [Running Node Scripts](https://github.com/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
-    - [Testing the Docker Image](/Testing-Docker-Image)
+    - [Testing the Docker Image](/RohanNagar/thunder/wiki/Testing-Docker-Image)
   - Javadoc Format
     - Formatting Overview
     - Class
