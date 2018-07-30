@@ -7,7 +7,7 @@
 - [ ] HTTPS support **[In Progress]**
 - [x] Upgrade JUnit version to v5
 - [x] Customizable HTML templates
-- [ ] Ability to turn on or off email verification
+- [x] Ability to turn on or off email verification
 - [x] Customizable email subject
 - [x] Customizable email messages
 - [ ] Publish JavaDocs
