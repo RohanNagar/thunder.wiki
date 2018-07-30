@@ -4,12 +4,6 @@ Build the image:
 $ sudo docker build -t rohannagar/thunder:test .
 ```
 
-Start local dependencies:
-
-```bash
-$ node tools/run-local-dependencies.js
-```
-
 Run the docker image:
 
 ```bash
@@ -25,5 +19,5 @@ rohannagar/thunder:test
 Run integration tests:
 
 ```bash
-$ node scripts/src/test-runner.js -n
+$ node scripts/src/test-runner.js
 ```
