@@ -1,23 +1,12 @@
-Build the image:
+Make sure you have [Docker](https://docs.docker.com/install/#supported-platforms)
+and [docker-compose](https://docs.docker.com/compose/install/) installed.
 
+Build and run Thunder with local dependencies:
 ```bash
-$ sudo docker build -t rohannagar/thunder:test .
+$ sudo docker-compose up -d
 ```
 
-Run the docker image:
-
+Wait for everything to come up, and then run integration tests without starting local dependencies:
 ```bash
-$ sudo docker run -it -d \
--e AWS_ACCESS_KEY_ID=1234567890 \
--e AWS_SECRET_ACCESS_KEY=1234567890 \
--v $(pwd)/config/test-config.yaml:/home/config/config.yaml \
---net="host" \
---name thunder \
-rohannagar/thunder:test
-```
-
-Run integration tests:
-
-```bash
-$ node scripts/src/test-runner.js
+$ node scripts/tools/test-runner.js -n
 ```
