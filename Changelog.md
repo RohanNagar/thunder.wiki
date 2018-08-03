@@ -60,6 +60,9 @@
 
   On each `POST` `/verify` request, a verification URL will be generated for the specific user and a String replacement will replace the `urlPlaceholderString` with the correct URL before sending the message. The default placeholder string is `CODEGEN-URL`.
 
+#### Fixes
+* `POST` `/verify` now correctly checks for a matching user password in the request header before sending the email.
+
 #### Changes to Existing Features
 * ⚠️ All configuration options that used hyphens now are camel-case. For example, `table-name` has become `tableName`
 * ⚠️ The `ses` configuration object has been renamed to `email`
@@ -76,6 +79,8 @@
 * Multiple custom issue templates added for creating new Github issues
 * Enforce Javadoc on class definitions
 * Switch to [Codecov](https://codecov.io/gh/RohanNagar/thunder) for coverage reports
+* More thorough integration tests, as well as integration tests against the Docker image
+* Maven release build adds Javadoc, sources, and GPG signatures
 
 #### Dependency Upgrades
 * `aws-java-sdk` 1.11.311 -> 1.11.375
