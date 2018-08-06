@@ -6,6 +6,15 @@ In the coming releases, Thunder will include more options for database providers
 To create a DynamoDB table, use the template in `scripts/aws/dynamo-table.yaml` and deploy that template to AWS using CloudFormation. Use the desired table name as the `TableName` parameter to the template.
 
 ## Configure SES
+
+> This step is only required if you want to have email verification enabled on your Thunder instance (which is the default).
+> If you want to skip this and disable email verification, set the following configuration option:
+
+```yaml
+email:
+  enabled: false
+```
+
 Set up SES using the instructions in the AWS console. If you want to send email from a domain that you own, follow these steps:
 
 1. Choose the "Verify a Domain" option from the SES portal. This will provide you with a DNS verification record set. The set includes:
