@@ -83,7 +83,7 @@
 * Maven release build adds Javadoc, sources, and GPG signatures
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.311 -> 1.11.375
+* `aws-java-sdk` 1.11.311 -> 1.11.380
 * `checkstyle` 8.9 -> 8.11
 * `dagger` 2.15 -> 2.16
 * `dropwizard` 1.3.1 -> 1.3.5
@@ -92,12 +92,12 @@
 * `maven-compiler-plugin` 3.7.0 -> 3.8.0
 * `maven-shade-plugin` 2.3 -> 3.1.1
 * `maven-surefire-plugin` 2.21.0 -> 2.22.0
-* `mockito` 2.18.0 -> 2.20.1
+* `mockito` 2.18.0 -> 2.21.0
 * `thunder-client` 0.1.0 -> 0.2.0
 * _Node.js (DevOps) Dependencies:_
   * _`async` 2.6.0 -> 2.6.1_
-  * _`aws-sdk` 2.238.1 -> 2.282.1_
-  * _`eslint` 4.19.1 -> 5.2.0_
+  * _`aws-sdk` 2.238.1 -> 2.286.1_
+  * _`eslint` 4.19.1 -> 5.3.0_
 
 ## v1.2.0
 
