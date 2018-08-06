@@ -10,10 +10,8 @@
 - [x] Ability to turn on or off email verification
 - [x] Customizable email subject
 - [x] Customizable email messages
-- [ ] Publish JavaDocs
-- [ ] Create template/script that can create a K8s cluster
-- [ ] Set up pipeline to deploy Thunder to existing K8s cluster
-- [ ] Publish client library on Maven Central
+- [x] Create template that can create a K8s cluster
+- [ ] Publish client library on Maven Central & Publish Javadocs
 - [ ] Update documentation everywhere
 - [x] Include dynamic URLs in email messages
 - [x] Configuration option for URL placeholder in custom HTML
