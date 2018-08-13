@@ -80,13 +80,13 @@
 * Multiple custom issue templates added for creating new Github issues
 * Enforce Javadoc on class definitions
 * Switch to [Codecov](https://codecov.io/gh/RohanNagar/thunder) for coverage reports
-* More thorough integration tests, as well as integration tests against the Docker image
+* A new integration test format, more thorough tests, and integration tests against the Docker image
 * Maven release build adds Javadoc, sources, and GPG signatures
 
 #### Dependency Upgrades
-* `aws-java-sdk` 1.11.311 -> 1.11.380
-* `checkstyle` 8.9 -> 8.11
-* `dagger` 2.15 -> 2.16
+* `aws-java-sdk` 1.11.311 -> 1.11.385
+* `checkstyle` 8.9 -> 8.12
+* `dagger` 2.15 -> 2.17
 * `dropwizard` 1.3.1 -> 1.3.5
 * `jackson-api` 2.9.5 -> 2.9.6
 * `junit` 4.12 -> 5.2.0
@@ -97,7 +97,7 @@
 * `thunder-client` 0.1.0 -> 0.2.0
 * _Node.js (DevOps) Dependencies:_
   * _`async` 2.6.0 -> 2.6.1_
-  * _`aws-sdk` 2.238.1 -> 2.286.2_
+  * _`aws-sdk` 2.238.1 -> 2.291.0_
   * _`eslint` 4.19.1 -> 5.3.0_
 
 ## v1.2.0
