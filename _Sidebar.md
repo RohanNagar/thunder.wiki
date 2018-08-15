@@ -6,6 +6,8 @@
   - [Configuration Options](/RohanNagar/thunder/wiki/Configuration-Options)
     - [Email Verification](/RohanNagar/thunder/wiki/Email-Verification)
   - [Using HTTPS](/RohanNagar/thunder/wiki/supporting-https)
+    - [Example CA certificate config](/RohanNagar/thunder/wiki/ca-config)
+    - [Example x509 certificate config](/RohanNagar/thunder/wiki/x509-config)
   - Deployment
     - [Deployment Steps](/RohanNagar/thunder/wiki/Deployment-Steps)
     - [Deploying on Azure](/RohanNagar/thunder/wiki/Deploy-on-Azure)
