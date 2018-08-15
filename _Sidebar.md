@@ -20,7 +20,6 @@
 - Developer Guides
   - Development & Testing
     - [Testing Overview](/RohanNagar/thunder/wiki/Testing-Overview)
-    - [Running Node Scripts](/RohanNagar/thunder/wiki/Running-Node.js-Scripts)
     - [Testing the Docker Image](/RohanNagar/thunder/wiki/Testing-Docker-Image)
   - Javadoc Format
     - Formatting Overview
