@@ -6,11 +6,11 @@ crucial to the long term success and security of a key management system.
 
 ## Step 1: Create a self signed root CA certificate
 
-	The root CA will act as your identity. Users will have a copy of your root CA certificate and will
-	use this when verifying the authenticicty of a Thunder instance. While the public key is known by anyone
-	it is crucial that you keep the private key safe from everyone (preferably offline). 
+The root CA will act as your identity. Users will have a copy of your root CA certificate and will
+use this when verifying the authenticicty of a Thunder instance. While the public key is known by anyone
+it is crucial that you keep the private key safe from everyone (preferably offline). 
 
-	This command will create your root CA certificate and it's corresponding private key both in PEM format.
+This command will create your root CA certificate and it's corresponding private key both in PEM format.
 
 	$ openssl req -x509 -new -out rootCA.crt -config openssl_ca.cnf
 
