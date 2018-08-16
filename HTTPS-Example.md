@@ -57,13 +57,15 @@ crucial to the long term success and security of a key management system.
 	-srckeystore server.p12 -srcstoretype PKCS12 -srcstorepass password
 
 	Make sure you use the password for the java key store you created in
-	step 3 for the "srcstorepass" flag. The destkeypass is the password
+        step 3 for the "srcstorepass" flag. The destkeypass is the password
 	for the java keystore you are creating.
 
 ## Step 6: Add fields to Dropwizard configuration file
 
-        Next we need to give Dropwizard the path to our keystore so it can encrypt our traffic. `keyStorePath` and `keyStorePassword` will specify the path and password of the keystore created in step 5. `validateCerts` and `validatePeers` are included as false to clarify that peers and clients will not require a certificate themselves 
-for validation. Here is an example config.yaml used for Thunder`s development environment:
+        Next we need to give Dropwizard the path to our keystore so it can encrypt our traffic. `keyStorePath` and  
+        `keyStorePassword` will specify the path and password of the keystore created in step 5. `validateCerts` 
+        and `validatePeers` are included as false to clarify that peers and clients will not require a certificate 
+        themselves for validation. Here is an example config.yaml used for Thunder`s development environment:
 
 ```
 # Information to access DynamoDB
