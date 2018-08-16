@@ -53,7 +53,7 @@ Make sure you use the password for the java key store you created in step 3 for 
 
 Next we need to give Dropwizard the path to our keystore so it can encrypt our traffic. keyStorePath and keyStorePassword will specify the path and password of the keystore created in step 5. validateCerts and validatePeers are included as false to clarify that peers and clients will not require a certificate themselves for validation. Here is an example config.yaml used for Thunders development environment:
 
-```
+```yaml
 # Information to access DynamoDB
 dynamo:
   endpoint: http://localhost:4567
