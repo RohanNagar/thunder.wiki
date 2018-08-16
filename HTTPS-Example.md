@@ -100,7 +100,17 @@ server:
 
 We need to load the root CA's certificate onto our computers local certificate store and mark it as trustworthy.	Most common CA certificates are already on your computer when you purchase the operating system. This usually means you can connect to most websites without trouble since they will have signed a certificate with a common CA. Our CA is anything but common so we have to take this extra step for our connection can be trusted.
 
-On MacOS open keychain access and do file > import items then navigate to your public rootCA.crt certificate
+On MacOS open keychain access and do file > import items then navigate to your public rootCA.crt certificate. Or:
+
+```bash
+$ sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain ~/rootCA.crt
+```
+
+To remove:
+
+```bash
+$ sudo security delete-certificate -c "<name of existing certificate>"
+```
 
 On Linux (Ubuntu):
 
@@ -109,7 +119,7 @@ $ sudo cp rootCA.crt /usr/local/share/ca-certificates/rootCA.crt
 $ sudo update-ca-certificates
 ```
 
-to remove on Linux:
+To remove:
 
 ```bash
 $ sudo rm /usr/local/share/ca-certificates/rootCA.crt
