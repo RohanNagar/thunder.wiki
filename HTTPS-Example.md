@@ -16,49 +16,38 @@ This command will create your root CA certificate and it's corresponding private
 
 ## Step 2: Create a server certificate
 
-	The server certificate is what a specific Thunder instance uses to encrypt traffice to a connected user.
-	Both the private and public keys are stored on the server to make this possible.
+The server certificate is what a specific Thunder instance uses to encrypt traffice to a connected user. Both the private and public keys are stored on the server to make this possible.
 
-	This command will create a certificate sign request (CSR) containg your servers public key. We will sign this
-	key with the rootCA's private key and output a new certifiacte containg the servers private key and 
-	a signature from the root CA. The config file also defines the key length for generating a private key
-	and where to write it to.
+This command will create a certificate sign request (CSR) containg your servers public key. We will sign this
+	
+key with the rootCA's private key and output a new certifiacte containg the servers private key and a signature from the root CA. The config file also defines the key length for generating a private key and where to write it to.
 
 	$ openssl req -config openssl.cnf -new -out server.csr
 
 ## Step 3: Sign the server certificate with the root CA certificate
 
-	Signing the server certificate with our root CA certificate allows a user with our trusted root CA
-	certificate to validate any specific Thunder certificate as trusted since the root CA signed it.
+Signing the server certificate with our root CA certificate allows a user with our trusted root CA certificate to validate any specific Thunder certificate as trusted since the root CA signed it.
 
-	NOTE: Signing a CSR with extension fields does NOT copy the fields to the resulting certificate. For this you
-	have to specify the extensions in the command line directly as shown in the below command.
+NOTE: Signing a CSR with extension fields does NOT copy the fields to the resulting certificate. For this you have to specify the extensions in the command line directly as shown in the below command.
 
 	$ openssl x509 -req -in server.csr -CA rootCA.crt -CAkey rootCA.key -CAcreateserial -out server.crt -days 500 -sha256 -extfile openssl.cnf -extensions v3_req
 
 ## Step 4: Convert server certificate and private key to PKCS#12 format
 
-	The java keystore (jks) follows the pkcs#12 standard for storing and managing public certificates and private keys. This means we need to convert out public certificate and private key into a pkcs12 file so the java keystore and import and use our certificates.
+The java keystore (jks) follows the pkcs#12 standard for storing and managing public certificates and private keys. This means we need to convert out public certificate and private key into a pkcs12 file so the java keystore and import and use our certificates.
 
 	$ openssl pkcs12 -export -in server.crt -inkey server.key -out server.p12 -CAfile rootCA.crt
 
-	 This command takes in our server cert and private key, then takes
-	 in the CA certificate that signed it to create a complete certificate
-	 chain. If we had CA's further up the chain we would include them too.
+This command takes in our server cert and private key, then takes in the CA certificate that signed it to create a complete certificate chain. If we had CA's further up the chain we would include them too.
 
 ## Step 5: Load the server certificate into the Java keystore
 
-	The keystore allows dropwizard to recognize our keys and encrypt our traffic / prove our identity to users. The entire
-	certificate chain from the root CA's certificate to the servers certificate needs to be included. This is because
-	a user should be able to confirm the root of trust as your CA certificate
-	no matter how many intermediate CA's and server certificates exist.
+The keystore allows dropwizard to recognize our keys and encrypt our traffic / prove our identity to users. The entire certificate chain from the root CA's certificate to the servers certificate needs to be included. This is because	a user should be able to confirm the root of trust as your CA certificate no matter how many intermediate CA's and server certificates exist.
 
 	$ keytool -importkeystore -deststorepass password -destkeypass password -destkeystore server.jks \
 	-srckeystore server.p12 -srcstoretype PKCS12 -srcstorepass password
 
-	Make sure you use the password for the java key store you created in
-        step 3 for the "srcstorepass" flag. The destkeypass is the password
-	for the java keystore you are creating.
+Make sure you use the password for the java key store you created in step 3 for the "srcstorepass" flag. The destkeypass is the password for the java keystore you are creating.
 
 ## Step 6: Add fields to Dropwizard configuration file
 
