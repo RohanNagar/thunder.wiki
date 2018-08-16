@@ -5,7 +5,8 @@
   - [User Attributes](/RohanNagar/thunder/wiki/User-Attributes)
   - [Configuration Options](/RohanNagar/thunder/wiki/Configuration-Options)
     - [Email Verification](/RohanNagar/thunder/wiki/Email-Verification)
-  - [Using HTTPS](/RohanNagar/thunder/wiki/supporting-https)
+  - [HTTPS Support](/RohanNagar/thunder/wiki/supporting-https)
+    - [Example](/RohanNagar/thunder/wiki/HTTPS_example)
     - [openssl_ca.cnf](/RohanNagar/thunder/wiki/ca-config)
     - [openssl.cnf](/RohanNagar/thunder/wiki/x509-config)
   - Deployment
