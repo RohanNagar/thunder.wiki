@@ -60,17 +60,9 @@ crucial to the long term success and security of a key management system.
 	step 3 for the "srcstorepass" flag. The destkeypass is the password
 	for the java keystore you are creating.
 
-## Step 6: Load the root CA certificate into your local certificate store
+## Step 6: Add fields to Dropwizard configuration file
 
-	We need to load the root CA's certificate onto our computers local certificate store and mark it as trustworthy.
-	Most common CA certificates are already on your computer when you purchase the operating system. This usually means
-	you can connect to most websites without trouble since they will have signed a certificate with a common CA. Our CA is anything but common so we have to take this extra step for our connection can be trusted.
-
-	On mac upen keychain access and do file > import items then navigate to your public rootCA.crt certificate
-
-## Step 7: Add fields to Dropwizard configuration file
-
-        Next we need to give Dropwizard the path to our keystore so it can encrypt our traffic. 'keyStorePath' and 'keyStorePassword' will specify the path and password of the keystore created in step 5. 'validateCerts' and 'validatePeers' are included as false to clarify that peers and clients will not require a certificate themselves 
+        Next we need to give Dropwizard the path to our keystore so it can encrypt our traffic. `keyStorePath` and `keyStorePassword` will specify the path and password of the keystore created in step 5. `validateCerts` and `validatePeers` are included as false to clarify that peers and clients will not require a certificate themselves 
 for validation. Here is an example config.yaml used for Thunder's development environment:
 
 ```
@@ -115,6 +107,14 @@ server:
       validateCerts: false
       validatePeers: false
 ```
+
+## Step 7: Load the root CA certificate into your local certificate store
+
+	We need to load the root CA's certificate onto our computers local certificate store and mark it as trustworthy.
+	Most common CA certificates are already on your computer when you purchase the operating system. This usually means
+	you can connect to most websites without trouble since they will have signed a certificate with a common CA. Our CA is anything but common so we have to take this extra step for our connection can be trusted.
+
+	On mac upen keychain access and do file > import items then navigate to your public rootCA.crt certificate
 
 ## Example certificate configuration files
 
