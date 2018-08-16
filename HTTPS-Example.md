@@ -68,6 +68,53 @@ crucial to the long term success and security of a key management system.
 
 	On mac upen keychain access and do file > import items then navigate to your public rootCA.crt certificate
 
+## Step 7: Add fields to Dropwizard configuration file
+
+        Next we need to give Dropwizard the path to our keystore so it can encrypt our traffic. 'keyStorePath' and 'keyStorePassword' will specify the path and password of the keystore created in step 5. 'validateCerts' and 'validatePeers' are included as false to clarify that peers and clients will not require a certificate themselves 
+for validation. Here is an example config.yaml used for Thunder's development environment:
+
+```
+# Information to access DynamoDB
+dynamo:
+  endpoint: http://localhost:4567
+  region: us-east-1
+  tableName: pilot-users-test
+
+# Information to access SES
+email:
+  endpoint: http://localhost:9001
+  region: us-east-1
+  fromAddress: noreply@sanctionco.com
+  messageOptions:
+    subject: Verification Message
+
+# Approved Application Authentication Credentials
+approvedKeys:
+  - application: application
+    secret: secret
+
+# Server configuration
+server:
+  applicationConnectors:
+    - type: http
+      port: 8080
+    - type: https
+      port: 8443
+      keyStorePath: /Users/nickeckert/thunder-keys/server.jks
+      keyStorePassword: password
+      validateCerts: false
+      validatePeers: false
+
+  adminConnectors:
+    - type: http
+      port: 8081
+    - type: https
+      port: 8444
+      keyStorePath: /Users/nickeckert/thunder-keys/server.jks
+      keyStorePassword: password
+      validateCerts: false
+      validatePeers: false
+```
 
 ## Example certificate configuration files
 
