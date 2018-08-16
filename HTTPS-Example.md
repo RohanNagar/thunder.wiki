@@ -68,7 +68,12 @@ crucial to the long term success and security of a key management system.
 
 	On mac upen keychain access and do file > import items then navigate to your public rootCA.crt certificate
 
+
+## Example certificate configuration files
+
 ```
+Openssl CA config
+
 # This file is used to create a CA certificate and private key for Sanction development.
 
 [ req ]
@@ -96,6 +101,8 @@ keyUsage = critical, digitalSignature, cRLSign, keyCertSign
 ```
 
 ```
+Openssl server config
+
 # This file is used to create a CSR for signing with the Sanction development CA.
 
 [ req ]
