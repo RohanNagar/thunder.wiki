@@ -61,6 +61,9 @@ crucial to the long term success and security of a key management system.
 	for the java keystore you are creating.
 
 ## Step 6: Add fields to Dropwizard configuration file
+
+Next we need to give Dropwizard the path to our keystore so it can encrypt our traffic. keyStorePath and keyStorePassword will specify the path and password of the keystore created in step 5. validateCerts and validatePeers are included as false to clarify that peers and clients will not require a certificate themselves for validation. Here is an example config.yaml used for Thunders development environment:
+
 ```
 # Information to access DynamoDB
 dynamo:
