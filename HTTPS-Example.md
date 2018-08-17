@@ -180,5 +180,5 @@ organizationalUnitName = "Development"
 commonName             = "sanctionco.com"
 
 [ v3_req ]
-subjectAltName = DNS:www.sanctionco.com,DNS:sanctionco.com
+subjectAltName = DNS:www.sanctionco.com,DNS:sanctionco.com,DNS:localhost
 ```
