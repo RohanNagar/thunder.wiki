@@ -22,7 +22,7 @@ This command will create a certificate sign request (CSR) containg your servers 
 	
 key with the rootCA's private key and output a new certifiacte containg the servers private key and a signature from the root CA. The config file also defines the key length for generating a private key and where to write it to.
 
-	$ openssl req -config openssl.cnf -new -out server.csr
+	$ openssl req -new -out server.csr -config openssl.cnf
 
 ## Step 3: Sign the server certificate with the root CA certificate
 
