@@ -66,6 +66,7 @@
 #### Changes to Existing Features
 * ⚠️ All configuration options that used hyphens now are camel-case. For example, `table-name` has become `tableName`
 * ⚠️ The `ses` configuration object has been renamed to `email`
+* ⚠️ The `dynamo` configuration object has been renamed to `database`
 * ⚠️ The package name for the `api`, `application`, and `client` have changed from `com.sanction.thunder` to `com.sanctionco.thunder`
 
 #### Client
