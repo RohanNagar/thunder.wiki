@@ -1,17 +1,17 @@
 Thunder is highly configurable to fit your needs. This page serves as an extensive guide to what configuration options are available. If something that you wanted to configure is not available, open an issue to let us know!
 
-- [DynamoDB](#dynamodb)
+- [Database](#database)
 - [Email](#email)
 - [Basic Authentication Keys](#basic-authentication-keys)
 - [Property Validation](#property-validation)
 - [Dropwizard Configuration](#dropwizard-configuration)
 
-## DynamoDB
+## Database
 
 This configuration object is **REQUIRED**.
 
 ```yaml
-dynamo:
+database:
   endpoint:
   region:
   tableName:
