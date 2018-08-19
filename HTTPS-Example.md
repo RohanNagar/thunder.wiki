@@ -128,9 +128,8 @@ $ sudo update-ca-certificates --fresh
 
 ## Example certificate configuration files
 
-```
 Openssl CA config
-
+```
 # This file is used to create a CA certificate and private key for Sanction development.
 
 [ req ]
@@ -157,9 +156,9 @@ basicConstraints = critical, CA:true
 keyUsage = critical, digitalSignature, cRLSign, keyCertSign
 ```
 
-```
 Openssl server config
 
+```
 # This file is used to create a CSR for signing with the Sanction development CA.
 
 [ req ]
