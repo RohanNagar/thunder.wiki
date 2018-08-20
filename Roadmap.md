@@ -10,11 +10,11 @@
 - [ ] Handle complex password hashing schemes
 - [ ] Add Azure Cosmos DB integration
 - [ ] Allow database provider to be customizable (AWS/Azure)
-- [ ] Optionally request a CAPTCHA when creating a user [can be pushed to v2.2.0]
 - [ ] Create a Helm chart
 - [ ] Deploy v2.1.0!
 
 ## v2.2.0
+- [ ] Optionally request a CAPTCHA when creating a user
 - [ ] New Endpoint: Batch Create Users
 - [ ] New Database Provider: Google Cloud
 
