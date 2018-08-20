@@ -1,27 +1,22 @@
-## v2.0.0
-- [x] Make User object general
-- [x] More User object tests
-- [x] Fix config syntax style
-- [x] Move validation to single class
-- [x] Property validation
-- [ ] HTTPS support **[In Progress]**
-- [x] Upgrade JUnit version to v5
-- [x] Customizable HTML templates
-- [x] Ability to turn on or off email verification
-- [x] Customizable email subject
-- [x] Customizable email messages
-- [x] Create template that can create a K8s cluster
-- [ ] Publish client library on Maven Central & Publish Javadocs
-- [ ] Update documentation everywhere
-- [x] Include dynamic URLs in email messages
-- [x] Configuration option for URL placeholder in custom HTML
-- [ ] Deploy v2.0.0!
+## v2.0.0 Cleanup
+- [ ] Finish publishing to Maven Central and Javadocs [In Progress]
 
 ## v2.1.0
+- [ ] Merge Travis and Gitlab CI [In Progress]
+- [ ] Clean up integration tests, add more integration test runs
+- [ ] Define a good format for all Javadoc
+- [ ] Create documentation page
+- [ ] Clean up code quality and maintainability issues
+- [ ] Handle complex password hashing schemes
 - [ ] Add Azure Cosmos DB integration
-- [ ] Add Google Cloud Platform DB integration
-- [ ] Allow database provider to be customizable (AWS/Azure/GCP)
+- [ ] Allow database provider to be customizable (AWS/Azure)
+- [ ] Optionally request a CAPTCHA when creating a user [can be pushed to v2.2.0]
+- [ ] Create a Helm chart
 - [ ] Deploy v2.1.0!
+
+## v2.2.0
+- [ ] New Endpoint: Batch Create Users
+- [ ] New Database Provider: Google Cloud
 
 ## Misc
 - [ ] Build `thunder-manager` to automate Thunder depolyments
