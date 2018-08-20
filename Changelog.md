@@ -1,6 +1,10 @@
 ## v2.1.0 [Upcoming]
 
-No changes yet.
+### Dependency Upgrades
+* `aws-java-sdk` 1.11.385 -> 1.11.390
+* _Node.js (DevOps) Dependencies:_
+  * _`aws-sdk` 2.291.0 -> 2.296.0_
+  * _`eslint` 5.3.0 -> 5.4.0_
 
 ## v2.0.0
 ### ✳️ Added
