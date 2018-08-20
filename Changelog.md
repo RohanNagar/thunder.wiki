@@ -3,28 +3,7 @@
 No changes yet.
 
 ## v2.0.0
-
-#### Features
-* ⚠️ `PilotUser` has been renamed to `User`
-* ⚠️ The user object now has an expandable map of properties, so the user JSON is no longer confined to what is defined in the code.
-
-    Example of new User object:
-    ```json
-    {
-      "email" : {
-        "address" : "test@test.com",
-        "verified" : "true",
-        "verificationToken" : "hashToken"
-      },
-      "password" : "12345",
-      "properties" : {
-        "stringProperty" : "myUserObject",
-        "integerProperty": 1000,
-        "listsWorkToo": ["hello", "world"]
-      }
-    }
-    ```
-  This applies to **ALL** `/user` methods: `GET`, `POST`, `PUT`, `DELETE` and **ALL** `/verify` methods: `GET`, `POST`
+### ✳️ Added
 
 * Property Validation
   
@@ -64,23 +43,40 @@ No changes yet.
 
   On each `POST` `/verify` request, a verification URL will be generated for the specific user and a String replacement will replace the `urlPlaceholderString` with the correct URL before sending the message. The default placeholder string is `CODEGEN-URL`.
 
-#### Fixes
-* `POST` `/verify` now correctly checks for a matching user password in the request header before sending the email.
+### ✴️ Changed
 
-#### Changes to Existing Features
+* ⚠️ `PilotUser` has been renamed to `User`
+* ⚠️ The user object now has an expandable map of properties, so the user JSON is no longer confined to what is defined in the code.
+
+    Example of new User object:
+    ```json
+    {
+      "email" : {
+        "address" : "test@test.com",
+        "verified" : "true",
+        "verificationToken" : "hashToken"
+      },
+      "password" : "12345",
+      "properties" : {
+        "stringProperty" : "myUserObject",
+        "integerProperty": 1000,
+        "listsWorkToo": ["hello", "world"]
+      }
+    }
+    ```
+  This applies to **ALL** `/user` methods: `GET`, `POST`, `PUT`, `DELETE` and **ALL** `/verify` methods: `GET`, `POST`
 * ⚠️ All configuration options that used hyphens now are camel-case. For example, `table-name` has become `tableName`
 * ⚠️ The `ses` configuration object has been renamed to `email`
 * ⚠️ The `dynamo` configuration object has been renamed to `database`
 * ⚠️ The package name for the `api`, `application`, and `client` have changed from `com.sanction.thunder` to `com.sanctionco.thunder`
 
-#### Client
+### ⚛ Fixed
+* `POST` `/verify` now correctly checks for a matching user password in the request header before sending the email.
+
+### ☕ Client
 * ⚠️ `PilotUser` renamed to `User` and object definition changed. See the `Features` section above for more information.
 
-#### Code Organization (Internal)
-* Refactored `UsersDao` to be an `interface` and changed the existing DynamoDB DAO to implement that interface as `DynamoDbUsersDao`
-* Moved all request validation to separate class
-
-#### DevOps
+### ➡️ DevOps
 * New [logo](https://github.com/RohanNagar/thunder/blob/master/scripts/resources/vertical.png)!
 * Multiple custom issue templates added for creating new Github issues
 * Enforce Javadoc on class definitions
@@ -88,7 +84,7 @@ No changes yet.
 * A new integration test format, more thorough tests, and integration tests against the Docker image
 * Maven release build adds Javadoc, sources, and GPG signatures
 
-#### Dependency Upgrades
+### Dependency Upgrades
 * `aws-java-sdk` 1.11.311 -> 1.11.385
 * `checkstyle` 8.9 -> 8.12
 * `dagger` 2.15 -> 2.17
