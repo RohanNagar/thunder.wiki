@@ -47,6 +47,8 @@
 
   On each `POST` `/verify` request, a verification URL will be generated for the specific user and a String replacement will replace the `urlPlaceholderString` with the correct URL before sending the message. The default placeholder string is `CODEGEN-URL`.
 
+* Documentation on [How to Get Started with HTTPS](/RohanNagar/thunder/wiki/Quick-Start)
+
 ### ✴️ Changed
 
 * ⚠️ `PilotUser` has been renamed to `User`
