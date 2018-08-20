@@ -1,4 +1,8 @@
-## v2.0.0 [Upcoming]
+## v2.1.0 [Upcoming]
+
+No changes yet.
+
+## v2.0.0
 
 #### Features
 * ⚠️ `PilotUser` has been renamed to `User`
