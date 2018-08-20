@@ -6,7 +6,8 @@
   - [Configuration Options](/RohanNagar/thunder/wiki/Configuration-Options)
     - [Email Verification](/RohanNagar/thunder/wiki/Email-Verification)
   - [HTTPS Support](/RohanNagar/thunder/wiki/supporting-https)
-    - [Example](/RohanNagar/thunder/wiki/HTTPS-Example)
+    - [Quick Start](/RohanNagar/thunder/wiki/Quick-Start)
+    - [Full Example](/RohanNagar/thunder/wiki/HTTPS-Example)
   - Deployment
     - [Deployment Steps](/RohanNagar/thunder/wiki/Deployment-Steps)
     - [Deploying on Azure](/RohanNagar/thunder/wiki/Deploy-on-Azure)
