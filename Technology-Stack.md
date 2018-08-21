@@ -11,4 +11,5 @@ This page contains a list of tools and technologies that are being used in Thund
 - [GitLab](https://gitlab.com/RohanNagar/thunder) for mirroring the repository and for building/pushing Docker images
 - [Codecov](https://codecov.io/gh/RohanNagar/thunder) for code coverage reports
 - [Dependabot](https://dependabot.com/) for keeping dependencies up to date
-- [JitPack](https://jitpack.io/#RohanNagar/thunder) for publishing Maven releases of the Java client
+- [Maven Central](https://search.maven.org/search?q=g:%22com.sanctionco.thunder%22%20AND%20a:%22client%22) for publishing Maven releases of the Java client
+- [Javadoc.io](http://javadoc.io/doc/com.sanctionco.thunder/client) for hosting Javadoc for all Java modules
