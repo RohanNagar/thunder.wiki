@@ -1,6 +1,3 @@
-## v2.0.0 Cleanup
-- [ ] Finish publishing to Maven Central and Javadocs [In Progress]
-
 ## v2.1.0
 - [ ] Merge Travis and Gitlab CI [In Progress]
 - [ ] Clean up integration tests, add more integration test runs
