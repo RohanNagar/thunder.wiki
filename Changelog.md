@@ -1,4 +1,15 @@
 ## v2.1.0 [Upcoming]
+### ✳️ Added
+
+### ✴️ Changed
+
+### ⚛ Fixed
+* _**(docs)**_ Do not generate Javadoc for generated Dagger source files
+
+### ☕ Client
+
+### ➡️ DevOps
+* Run all CI tasks on Travis, and run multiple integration tests in CI
 
 ### Dependency Upgrades
 * `aws-java-sdk` 1.11.385 -> 1.11.390
