@@ -1,6 +1,6 @@
 ## v2.1.0
 - [x] Merge Travis and Gitlab CI
-- [ ] Clean up integration tests, add more integration test runs [In Progress]
+- [x] Clean up integration tests, add more integration test runs
 - [ ] Define a good format for all Javadoc
 - [ ] Create documentation page
 - [ ] Clean up code quality and maintainability issues
