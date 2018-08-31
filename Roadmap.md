@@ -10,6 +10,7 @@
 ## v2.2.0
 - [ ] Add Azure Cosmos DB integration
 - [ ] Allow database provider to be customizable (AWS/Azure)
+- [ ] Generate OpenAPI definition
 - [ ] Create a Helm chart
 
 ## v2.3.0
