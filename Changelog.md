@@ -12,12 +12,16 @@
 * Run all CI tasks on Travis, and run multiple integration tests in CI
 
 ### Dependency Upgrades
-* `aws-java-sdk` 1.11.385 -> 1.11.401
+* `aws-java-sdk` 1.11.385 -> 1.11.405
 * `jacoco-maven-plugin` 0.8.1 -> 0.8.2
+* `junit-jupiter` 5.2.0 -> 5.3.0
+* `junit-platform` 1.2.0 -> 1.3.0
+* `mockito` 2.21.0 -> 2.22.0
 * `nexus-staging-maven-plugin` 1.6.7 -> 1.6.8
 * _Node.js (DevOps) Dependencies:_
-  * _`aws-sdk` 2.291.0 -> 2.307.0_
+  * _`aws-sdk` 2.291.0 -> 2.311.0_
   * _`eslint` 5.3.0 -> 5.5.0_
+  * _`eslint-config-google` 0.9.1 -> 0.10.0_
 
 ## v2.0.0
 ### ✳️ Added
