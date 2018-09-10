@@ -19,7 +19,7 @@
 * `mockito` 2.21.0 -> 2.22.0
 * `nexus-staging-maven-plugin` 1.6.7 -> 1.6.8
 * _Node.js (DevOps) Dependencies:_
-  * _`aws-sdk` 2.291.0 -> 2.311.0_
+  * _`aws-sdk` 2.291.0 -> 2.312.0_
   * _`eslint` 5.3.0 -> 5.5.0_
   * _`eslint-config-google` 0.9.1 -> 0.10.0_
 
