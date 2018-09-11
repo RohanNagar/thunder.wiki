@@ -2,9 +2,10 @@
 ### ✳️ Added
 
 ### ✴️ Changed
+* _**(docs)**_ Moved user documentation from the Github Wiki to [ReadTheDocs](https://thunder-api.readthedocs.io/en/latest/)
 
 ### ⚛ Fixed
-* _**(docs)**_ Do not generate Javadoc for generated Dagger source files
+* _**(docs)**_ Javadoc for generated Dagger source files is no longer generated
 
 ### ☕ Client
 
