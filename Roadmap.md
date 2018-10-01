@@ -1,11 +1,16 @@
 ## v2.1.0
 - [x] Merge Travis and Gitlab CI
 - [x] Clean up integration tests, add more integration test runs
+- [x] Create documentation page
 - [ ] Define a good format for all Javadoc
-- [ ] Create documentation page
-- [ ] Further cleanup of scripts, integration tests, etc
-- [ ] Clean up code quality and maintainability issues
-- [ ] Handle complex password hashing schemes
+- [ ] Clean up code. Javadoc, code quality, scripts, tests, etc
+- [ ] Clean up docs and add more docs where necessary
+- [ ] Allow for disabling of password header check
+- [ ] Enable server-side hashing
+- [ ] Endpoint: reset verification status
+  - [ ] Java client changes
+  - [ ] Javascript client changes
+
 
 ## v2.2.0
 - [ ] Add Azure Cosmos DB integration
