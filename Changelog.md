@@ -2,6 +2,7 @@
 ### ✳️ Added
 
 ### ✴️ Changed
+* When updating a user (`PUT /users`), email verification information can no longer be overwritten. Existing verification status will remain the same, or if the email has been updated, the verification status will be reset.
 * _**(docs)**_ Moved user documentation from the Github Wiki to [ReadTheDocs](https://thunder-api.readthedocs.io/en/latest/)
 
 ### ⚛ Fixed
@@ -13,7 +14,8 @@
 * Run all CI tasks on Travis, and run multiple integration tests in CI
 
 ### Dependency Upgrades
-* `aws-java-sdk` 1.11.385 -> 1.11.414
+* `aws-java-sdk` 1.11.385 -> 1.11.419
+* `dropwizard` 1.3.5 -> 1.3.6
 * `jackson-api` 2.9.6 -> 2.9.7
 * `jacoco-maven-plugin` 0.8.1 -> 0.8.2
 * `junit-jupiter` 5.2.0 -> 5.3.1
@@ -24,8 +26,8 @@
 * _Python (Documentation) Dependencies:_
   * _`sphinx` 1.7.7 -> 1.8.1_
 * _Node.js (DevOps) Dependencies:_
-  * _`aws-sdk` 2.291.0 -> 2.320.0_
-  * _`eslint` 5.3.0 -> 5.6.0_
+  * _`aws-sdk` 2.291.0 -> 2.325.0_
+  * _`eslint` 5.3.0 -> 5.6.1_
   * _`eslint-config-google` 0.9.1 -> 0.10.0_
 
 ## v2.0.0
