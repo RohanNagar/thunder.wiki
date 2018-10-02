@@ -1,5 +1,3 @@
-# Javadoc Guidelines
-
 This guide is based off of the [Liferay Javadoc guidelines](https://github.com/liferay/liferay-portal/blob/master/readme/ADVANCED_JAVADOC_GUIDELINES.markdown#class-descriptions).
 
 ## Table of Contents
