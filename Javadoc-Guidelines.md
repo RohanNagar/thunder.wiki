@@ -129,6 +129,8 @@ Method-level Javadoc should be written for *all* methods that are not simple get
 **Do not write method Javadocs for simple getters/setters.**
 However, if the getter/setter is more involved than a single line, then you should write a Javadoc for that method.
 
+Also, **do not write method Javadocs for the simple @Override methods: `equals()`, `hashCode()`, and `toString()`**.
+
 The following items are **required** for method-level Javadoc.
 
 1. A description that describes the purpose of the method. See [method descriptions below](#method-descriptions) for more information.
