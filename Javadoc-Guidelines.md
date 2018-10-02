@@ -1,29 +1,18 @@
-This guide is based off of the [Liferay Javadoc guidelines](https://github.com/liferay/liferay-portal/blob/master/readme/ADVANCED_JAVADOC_GUIDELINES.markdown#class-descriptions).
+When writing Javadoc within the Thunder project, developers should be adding Javadoc documentation to classes and methods. The following guidelines should be followed when writing or modifying Javadoc.
+
+These Javadoc guidelines are based off of the [Liferay Javadoc guidelines](https://github.com/liferay/liferay-portal/blob/master/readme/ADVANCED_JAVADOC_GUIDELINES.markdown#class-descriptions).
 
 ## Table of Contents
 
 1. [Class Javadoc Overview](#class-javadoc)
-1. [Class Descriptions](#class-descriptions)
-2. [Class Javadoc Tags](#class-javadoc-tags)
-    - [@param tags](#param-tags)
-    - [@see tags](#see-tags)
-    - [@since tags](#since-tags)
-    - [@deprecated tags](#deprecated-tags)
+2. [Class Descriptions](#class-descriptions)
+3. [Class Javadoc Tags](#class-javadoc-tags)
 4. [Method Javadoc Overview](#method-javadoc)
-3. [Method Descriptions](#method-descriptions)
-    - [Initial Method Descriptions](#initial-method-descriptions)
-    - [Detailed Method Descriptions](#detailed-method-descriptions)
-    - [More on Method Descriptions](#more-on-method-descriptions)
-4. [Method Javadoc Tags](#method-javadoc-tags)
-    - [@param tags](#param-tags)
-    - [@return tags](#return-tags)
-    - [@throws tags](#throws-tags)
-    - [@see tags for methods](#see-tags-for-methods)
-    - [@since tags for methods](#since-tags-for-methods)
-    - [@deprecated tags for methods](#deprecated-tags-for-methods)
-5. [Javadoc Linking](#javadoc-linking)
-6. [Formatting Tags](#formatting-tags)
-7. [Examples](#examples)
+5. [Method Descriptions](#method-descriptions)
+6. [Method Javadoc Tags](#method-javadoc-tags)
+7. [Javadoc Linking](#javadoc-linking)
+8. [Formatting Tags](#formatting-tags)
+9. [Examples](#examples)
     - [Class: Initial and detailed description](#class-initial-and-detailed-description)
     - [Constructor: with parameters](#constructor-with-parameters)
     - [Method: Get by primary key](#method-get-by-primary-key)
@@ -66,7 +55,7 @@ The following items are **required** for class-level Javadoc.
 
 Here are some rules for class descriptions:
 
-- **Start with a verb** - Whenever possible, start a class description with a verb to describe the purpose of the class.
+- **Start with a verb** - You should almost always start a class description with a verb to describe the purpose of the class.
 
     Example (UserResource): `Provides API methods create, update, fetch, and delete on user objects. The methods contained in this class are available at the /users endpoint, and return JSON in the response.`
 
