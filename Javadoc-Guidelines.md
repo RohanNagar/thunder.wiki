@@ -39,15 +39,17 @@ The following are rules for class descriptions:
 
 - **Start with a verb** - You should almost always start a class description with a verb to describe the purpose of the class.
 
-    Example (UserResource):
+  Example (UserResource):
 
-    ```java
-    /**
-     * Provides API methods to create, fetch, update, and delete {@code User}
-     * (in the {@code api} module) objects. The methods contained in this class are
-     * available at the {@code /users} endpoint, and return JSON in the response.
-     */
-    ```
+  ```java
+  /**
+   * Provides API methods to create, fetch, update, and delete {@code User}
+   * (in the {@code api} module) objects. The methods contained in this class are
+   * available at the {@code /users} endpoint, and return JSON in the response.
+   */
+  ```
+
+  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 - **Never begin with *This class*** - Never begin the description with *This
   class* or anything similar. However, it is acceptable to use this wording in
@@ -55,33 +57,33 @@ The following are rules for class descriptions:
 
   ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `SummaryJavadoc` Checkstyle rule_</font>.
 
-- **For an interface and its class** - If some explanation is necessary to
-  distinguish an interface from its class, follow the format below (e.g.,
-  `UsersDao.java`):
+- **For an interface and its class** - If some explanation is necessary to distinguish an interface from its class, follow the format below (e.g. `UsersDao.java`):
 
-    ```
-    Provides the base interface for the UsersDao service. Provides methods to create,
-    update, get, and delete users from a database.
-    ```
+  ```
+  Provides the base interface for the UsersDao service. Provides methods to create,
+  update, get, and delete users from a database.
+  ```
 
-    Likewise, the description of the implementation could be as follows (e.g.
-    `DynamoDbUsersDao.java`):
+  Likewise, the description of the implementation could be as follows (e.g. `DynamoDbUsersDao.java`):
 
-    ```
-    Provides the DynamoDB implementation for the UsersDao service. Provides methods to create,
-    update, get, and delete users from a database.
-    ```
+  ```
+  Provides the DynamoDB implementation for the UsersDao service. Provides methods to create,
+  update, get, and delete users from a database.
+  ```
+
+  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 - **For model classes (API entities)** - describe the methods and entities represented in the class. Use the following format:
 
-    ```
-    Represents a user, providing access to the user's email, password, and additional properties.
-    ```
+  ```
+  Represents a user, providing access to the user's email, password, and additional properties.
+  ```
 
-    In the above example:
-
+  In the above example:
     - State what entity the class represents (_Represents a user,_)
     - Describe what the entity provides (_providing access to the user's **properties**_).
+
+  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 ### Class Javadoc Tags
 
