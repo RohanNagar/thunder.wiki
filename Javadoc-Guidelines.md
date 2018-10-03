@@ -18,21 +18,42 @@ These Javadoc guidelines are based off of the [Liferay Javadoc guidelines](https
 The following items are **required** for class-level Javadoc.
 
 1. A description that describes the purpose of the class. See [class descriptions below](#class-descriptions) for more information.
+
+    ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `JavadocType`, `JavadocStyle`, and `SummaryJavadoc` Checkstyle rules_</font>.
+
 2. `@param` tags. Only necessary if the class has a [generic type parameter](https://docs.oracle.com/javase/tutorial/java/generics/types.html).
+
+    ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `JavadocType` and `NonEmptyAtclauseDescription` Checkstyle rules_</font>.
+
 3. `@see` tags. Only necessary if related classes would help the reader get a clearer view of the purpose of the class. This usually includes a parent class, any important ancestors, and the primary classes that use this class.
+
+    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
+
 4. `@since`/`@deprecated` tags. `@since` is only necessary if the class has moved packages or is replacing another class. `@deprecated` is only necessary if the class is deprecated for later removal.
+
+    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 ### Class Descriptions
 
-Here are some rules for class descriptions:
+The following are rules for class descriptions:
 
 - **Start with a verb** - You should almost always start a class description with a verb to describe the purpose of the class.
 
-    Example (UserResource): `Provides API methods create, update, fetch, and delete on user objects. The methods contained in this class are available at the /users endpoint, and return JSON in the response.`
+    Example (UserResource):
+
+    ```java
+    /**
+     * Provides API methods to create, fetch, update, and delete {@code User}
+     * (in the {@code api} module) objects. The methods contained in this class are
+     * available at the {@code /users} endpoint, and return JSON in the response.
+     */
+    ```
 
 - **Never begin with *This class*** - Never begin the description with *This
   class* or anything similar. However, it is acceptable to use this wording in
   later sentences/paragraphs.
+
+  ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `SummaryJavadoc` Checkstyle rule_</font>.
 
 - **For an interface and its class** - If some explanation is necessary to
   distinguish an interface from its class, follow the format below (e.g.,
@@ -51,8 +72,7 @@ Here are some rules for class descriptions:
     update, get, and delete users from a database.
     ```
 
-- **For model classes (API entities)** - describe the methods and entities
-  represented and manipulated in the class. Use the following format:
+- **For model classes (API entities)** - describe the methods and entities represented in the class. Use the following format:
 
     ```
     Represents a user, providing access to the user's email, password, and additional properties.
@@ -61,7 +81,7 @@ Here are some rules for class descriptions:
     In the above example:
 
     - State what entity the class represents (_Represents a user,_)
-    - Describe what the entity provides (_providing access to the user's <summary of methods>_).
+    - Describe what the entity provides (_providing access to the user's **properties**_).
 
 ### Class Javadoc Tags
 
