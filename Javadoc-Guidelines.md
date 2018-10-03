@@ -89,18 +89,23 @@ The following are rules for class descriptions:
 
 #### @param tags
 
-Use `@param` tags for a class or interface's
-[generic type parameters](https://docs.oracle.com/javase/tutorial/java/generics/types.html).
+Use `@param` tags for a class or interface's [generic type parameters](https://docs.oracle.com/javase/tutorial/java/generics/types.html).
 This should be the only case where a class/interface has parameters to document.
 
 The parameter type name should keep its syntax when defined. For example, this
 interface:
 
-    public interface BinaryFunction<T> extends Function<T, BinaryFile> {
+```java
+public interface BinaryFunction<T> extends Function<T, BinaryFile> {
+```
 
 should define the generic type parameter like this:
 
-    @param <T> the model's type
+```java
+@param <T> the model's type
+```
+
+![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `JavadocType` and `NonEmptyAtclauseDescription` Checkstyle rules_</font>.
 
 #### @see tags
 
@@ -109,27 +114,33 @@ the reader a clearer picture of the purpose of the class. This can include
 a parent class, any important ancestors, and the primary classes that use this
 class. An example of an `@see` tag declaration is the following:
 
-    @see com.sanctionco.thunder.authentication.ThunderAuthenticator
+```java
+@see com.sanctionco.thunder.authentication.ThunderAuthenticator ThunderAuthenticator
+```
+
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 #### @since tags
 
 The `@since` tag should always be used in cases where the class replaces a deprecated class
 _or_ where the class has been moved to a new package.
-Deprecations due to moving a class or replacing a class necessitate respective
-use of a @deprecated tag in the old class and a @since tag in the new class. For
+Deprecation due to moving a class or replacing a class necessitate respective
+use of a `@deprecated` tag in the old class and a `@since` tag in the new class. For
 specifying the version, use the next major version that has yet to be released.
 
 The preferred format for common `@since` messages are listed below.
 
-| Reason | @since Description
-| :----- | :-----------------
-| Replaced by former class | @since *version*, replaced {@link *fully qualified class*}
-| Moved to different package | @since *version*, moved from {@link *fully qualified class*}
+| Reason | @since Description |
+| :----- | :----------------- |
+| Replaced an existing class | @since *version*, replaced {@link *fully qualified class*} |
+| Moved to different package | @since *version*, moved from {@link *fully qualified class*} |
+
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 #### @deprecated tags
 
 The `@deprecated` tag should provide a short description that includes the
-release/version of initial deprecation, why the class was deprecated, and a link
+version of initial deprecation, why the class was deprecated, and a link
 to what should be used in its place. For specifying the version, use the next major version that has yet to be released.
 
 Note, if a class deprecation was due to moving or replacing a class, then the
@@ -138,12 +149,14 @@ class. See the former section for details.
 
 The preferred format for common `@deprecated` messages are listed below.
 
-| Deprecation Reason | @deprecated Description
-| :----------------- | :----------------------
-| Replaced | As of *version*, replaced by {@link *fully qualified class*}
-| Moved to different package | As of *version*, moved to {@link *fully qualified class*}
-| Some other reason | As of *version*, because *of some reason*
-| Not replaced | As of *version*, with no direct replacement
+| Deprecation Reason | @deprecated Description |
+| :----------------- | :---------------------- |
+| Replaced | As of *version*, replaced by {@link *fully qualified class*} |
+| Moved to different package | As of *version*, moved to {@link *fully qualified class*} |
+| Some other reason | As of *version*, because *of some reason* |
+| Not replaced | As of *version*, with no direct replacement |
+
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 ## Method Javadoc
 
