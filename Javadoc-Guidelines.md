@@ -60,8 +60,8 @@ Here are some rules for class descriptions:
 
     In the above example:
 
-    - State what entity the class represents (*Represents a user,*)
-    - Describe what the entity provides (*providing access to the user's *<summary of methods>*).
+    - State what entity the class represents (_Represents a user,_)
+    - Describe what the entity provides (_providing access to the user's <summary of methods>_).
 
 ### Class Javadoc Tags
 
@@ -91,8 +91,8 @@ class. An example of an `@see` tag declaration is the following:
 
 #### @since tags
 
-The `@since` tag should always be used in cases where the class is a class that
-replaces a deprecated class _or_ where the class has been moved to a new package.
+The `@since` tag should always be used in cases where the class replaces a deprecated class
+_or_ where the class has been moved to a new package.
 Deprecations due to moving a class or replacing a class necessitate respective
 use of a @deprecated tag in the old class and a @since tag in the new class. For
 specifying the version, use the next major version that has yet to be released.
