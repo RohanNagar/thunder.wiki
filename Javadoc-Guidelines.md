@@ -221,84 +221,84 @@ There are a few general rules for method descriptions:
 
 1. When referring to the current instance, say "this something".
 
-  Example: `Returns <code>true</code> if this person is an administrator.`
+    Example: `Returns <code>true</code> if this person is an administrator.`
 
-  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
+    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 2. When referring to parameters, use "the" instead of "a".
 
-  Example: `Returns the localized preferences value for the key.`
+    Example: `Returns the localized preferences value for the key.`
 
-  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
+    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 3. If there are multiple overloaded methods of the same name, each method should
 have a complete description of itself. Do not `@see` the other overloaded forms.
 
-  Distinguish between overloaded methods by uniquely describing each method in
-  the first sentence of the method description. This helps developers spot out
-  which of the overloaded methods they want to use when viewing the Javadoc
-  summary of the methods for the class. Remember, only the first sentence of
-  the method description shows in the method summary. The remaining sentences
-  (including sentences of the same paragraph following the first sentence) are
-  available in the full length method description.
+    Distinguish between overloaded methods by uniquely describing each method in
+    the first sentence of the method description. This helps developers spot out
+    which of the overloaded methods they want to use when viewing the Javadoc
+    summary of the methods for the class. Remember, only the first sentence of
+    the method description shows in the method summary. The remaining sentences
+    (including sentences of the same paragraph following the first sentence) are
+    available in the full length method description.
 
-  ```java
-  /**
-   * Determines if the user object is valid. Checks to ensure that the user is not null,
-   * the user's email is not null, the email address is valid, and that the user has a valid
-   * property map.
-   * ...
-   */
-  public void validate(User user)
-  ```
+    ```java
+    /**
+     * Determines if the user object is valid. Checks to ensure that the user is not null,
+     * the user's email is not null, the email address is valid, and that the user has a valid
+     * property map.
+     * ...
+     */
+    public void validate(User user)
+    ```
 
-  and
+    and
 
-  ```java
-  /**
-   * Determines if the given password and email are valid. Checks to ensure both are not null
-   * or empty.
-   * ...
-   */
-  public void validate(String password, String email)
-  ```
+    ```java
+    /**
+     * Determines if the given password and email are valid. Checks to ensure both are not null
+     * or empty.
+     * ...
+     */
+    public void validate(String password, String email)
+    ```
 
-  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
+    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 4. Start the description with `Returns ...` for a method used primarily for the value it returns.
 
-  ```java
-  /**
-   * Returns HTML to display as a success page after user verification.
-   * ...
-   */
-  public Response getSuccessHtml()
-  ```
+    ```java
+    /**
+     * Returns HTML to display as a success page after user verification.
+     * ...
+     */
+    public Response getSuccessHtml()
+    ```
 
-  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
+    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 5. Avoid simply restating the name of the method in the description. If it is not
 immediately obvious what a method does, it needs more explanation.
 
-  For example, the following is **NOT** a good example of a method description:
+    For example, the following is **NOT** a good example of a method description:
 
-  ```java
-  /**
-   * Updates the localization.
-   */
-  public String updateLocalization(String xml, String key, String value, String requestedLanguageId);
-  ```
+    ```java
+    /**
+     * Updates the localization.
+     */
+    public String updateLocalization(String xml, String key, String value, String requestedLanguageId);
+    ```
 
-  Write the following instead:
+    Write the following instead:
 
-  ```java
-  /**
-   * Updates the localized string for the language in the localizations XML.
-   */
-  public String updateLocalization(String xml, String key, String value, String requestedLanguageId);
-  ```
+    ```java
+    /**
+     * Updates the localized string for the language in the localizations XML.
+     */
+    public String updateLocalization(String xml, String key, String value, String requestedLanguageId);
+    ```
 
-  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
+    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 #### Longer Descriptions
 
