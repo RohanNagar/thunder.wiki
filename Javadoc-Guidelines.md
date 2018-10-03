@@ -161,113 +161,144 @@ The preferred format for common `@deprecated` messages are listed below.
 ## Method Javadoc
 
 Method-level Javadoc should be written for *all* methods that are not simple getters/setters.
+
 **Do not write method Javadocs for simple getters/setters.**
 However, if the getter/setter is more involved than a single line, then you should write a Javadoc for that method.
 
-Also, **do not write method Javadocs for `@Override` methods, especially `equals()`, `hashCode()`, and `toString()`** Only write Javadocs for `@Override` methods if you have additional documentation to add. In that case, start the Javadoc with `{@inheritDoc}`.
+![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `JavadocMethod#minLineCount` Checkstyle rule_</font>.
+
+**Do not write method Javadocs for `@Override` methods, especially `equals()`, `hashCode()`, and `toString()`** Only write Javadocs for `@Override` methods if you have additional documentation to add. In that case, start the Javadoc with `{@inheritDoc}`.
+
+![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `JavadocMethod#allowedAnnotations` Checkstyle rule_</font>.
 
 The following items are **required** for method-level Javadoc.
 
 1. A description that describes the purpose of the method. See [method descriptions below](#method-descriptions) for more information.
+
+    ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `JavadocMethod`, `JavadocStyle`, and `SummaryJavadoc` Checkstyle rules_</font>.
+
 2. `@param` tags for all method parameters.
+
+    ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `JavadocMethod` and `NonEmptyAtclauseDescription` Checkstyle rules_</font>.
+
 3. `@return` tag that describes what the method returns.
+
+    ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `JavadocMethod` and `NonEmptyAtclauseDescription` Checkstyle rules_</font>.
+
 4. `@throws` tag that describes all of the exceptions that the method may throw.
+
+    ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) _Checked by `JavadocMethod` and `NonEmptyAtclauseDescription` Checkstyle rules_</font>.
+
 3. `@see` tags. Only use `@see` when there are more details about something that could be gained by reading the docs for another method or class.
+
+    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
+
 4. `@since`/`@deprecated` tags. `@since` is only necessary if the method is replacing another or is renamed. `@deprecated` is only necessary if the method is deprecated for later removal. 
+
+    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 ### Method Descriptions
 
 Method descriptions should be split into two parts: the first sentence of the description, and the rest of the description.
-The first sentence (short description) is what most people will read and so should be the most informative.
+The first sentence (short description) is what most people will read and should be the most informative.
 
 #### Short Description Sentence
 
 Always use a verb to describe the method. The preferred format for the initial
 descriptions of several common methods are listed below.
 
-| Method Type | Description
-| :---------- | :----------
-| constructor(value) | Constructs a new ... with the given *value*.
-| setSomething(value) | Sets the *something of this thing*.
-| getSomething() | Returns the *something of this thing*.
-| getSomethings() | Returns the *somethings of this thing*. (Note, do **not** refer to collection type; instead, refer to the something in plural form.)
-| setSomething(boolean) | Sets whether *this thing is something*.
-| isSomething() | Returns <code>true</code> if *this thing is something*.
-| deleteSomething() | Deletes the *something*.
-| provideSomething() | Provides an instance of *something*.
-| updateSomething(value) | Updates the *something* with the new *value*.
+| Method Type | Description |
+| :---------- | :---------- |
+| constructor(value) | Constructs a new ... with the given *value*. |
+| getSomething() | Returns the *something of this thing*. |
+| getSomethings() | Returns the *somethings of this thing*. (Note, do **not** refer to collection type; instead, refer to the something in plural form.) |
+| isSomething() | Returns {@code true} if *this thing is something*. |
+| deleteSomething() | Deletes the *something*. |
+| provideSomething() | Provides an instance of *something*. |
+| updateSomething(value) | Updates the *something* with the new *value*. |
 
 There are a few general rules for method descriptions:
 
 1. When referring to the current instance, say "this something".
 
-    Example: `Returns <code>true</code> if this person is an administrator.`
+  Example: `Returns <code>true</code> if this person is an administrator.`
+
+  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 2. When referring to parameters, use "the" instead of "a".
 
-    Example: `Returns the localized preferences value for the key.`
+  Example: `Returns the localized preferences value for the key.`
+
+  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 3. If there are multiple overloaded methods of the same name, each method should
 have a complete description of itself. Do not `@see` the other overloaded forms.
 
-    Distinguish between overloaded methods by uniquely describing each method in
-    the first sentence of the method description. This helps developers spot out
-    which of the overloaded methods they want to use when viewing the Javadoc
-    summary of the methods for the class. Remember, only the first sentence of
-    the method description shows in the method summary. The remaining sentences
-    (including sentences of the same paragraph following the first sentence) are
-    available in the full length method description.
+  Distinguish between overloaded methods by uniquely describing each method in
+  the first sentence of the method description. This helps developers spot out
+  which of the overloaded methods they want to use when viewing the Javadoc
+  summary of the methods for the class. Remember, only the first sentence of
+  the method description shows in the method summary. The remaining sentences
+  (including sentences of the same paragraph following the first sentence) are
+  available in the full length method description.
 
-    ```java
-    /**
-     * Returns all immediate subfolders of the parent folder.
-     * ...
-     */
-     public List<Folder> getFolders(long repositoryId, long parentFolderId)
-    ```
+  ```java
+  /**
+   * Determines if the user object is valid. Checks to ensure that the user is not null,
+   * the user's email is not null, the email address is valid, and that the user has a valid
+   * property map.
+   * ...
+   */
+  public void validate(User user)
+  ```
 
-    and
+  and
 
-    ```java
-    /**
-     * Returns all immediate subfolders of the parent folder, optionally
-     * including mount folders for third-party repositories.
-     * ....
-     */
-     public List<Folder> getFolders(long repositoryId, long parentFolderId, boolean includeMountFolders)
-    ```
+  ```java
+  /**
+   * Determines if the given password and email are valid. Checks to ensure both are not null
+   * or empty.
+   * ...
+   */
+  public void validate(String password, String email)
+  ```
+
+  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 4. Start the description with `Returns ...` for a method used primarily for the value it returns.
 
-```java
-/**
- * Returns the organization with the primary key.
- *
- * ...
- */
-public Organization getOrganization(long organizationId)
-```
+  ```java
+  /**
+   * Returns HTML to display as a success page after user verification.
+   * ...
+   */
+  public Response getSuccessHtml()
+  ```
+
+  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 5. Avoid simply restating the name of the method in the description. If it is not
 immediately obvious what a method does, it needs more explanation.
 
-For example, the following is **NOT** a good example of a method description:
+  For example, the following is **NOT** a good example of a method description:
 
-```java
-/**
- * Updates the localization.
- */
-public String updateLocalization(String xml, String key, String value, String requestedLanguageId);
-```
+  ```java
+  /**
+   * Updates the localization.
+   */
+  public String updateLocalization(String xml, String key, String value, String requestedLanguageId);
+  ```
 
-Write the following instead:
+  Write the following instead:
 
-```java
-/**
- * Updates the localized string for the language in the localizations XML.
- */
-public String updateLocalization(String xml, String key, String value, String requestedLanguageId);
-```
+  ```java
+  /**
+   * Updates the localized string for the language in the localizations XML.
+   */
+  public String updateLocalization(String xml, String key, String value, String requestedLanguageId);
+  ```
+
+  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) _Not checked by Checkstyle rules_.
 
 #### Longer Descriptions
 
@@ -276,12 +307,10 @@ sentence(s) directly after the initial method description.
 
 ```java
 /**
- * Returns the parent organizations in order by closest ancestor.  The list
- * starts with the organization itself.
- *
- * ...
+ * Verifies the given email, marking it as verified in the database if the token matches the
+ * stored verification token. Depending on the given response type, the method will either return
+ * a response that contains the updated verified user or will redirect to an HTML success page.
  */
-public List<Organization> getParentOrganizations(long organizationId)
 ```
 
 **Important:** In the HTML generated from the Javadoc, only the initial method
