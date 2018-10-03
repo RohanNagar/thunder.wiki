@@ -9,10 +9,6 @@
   - Development & Testing
     - [Testing Overview](/RohanNagar/thunder/wiki/Testing-Overview)
     - [Testing the Docker Image](/RohanNagar/thunder/wiki/Testing-Docker-Image)
-  - Javadoc Format
-    - Formatting Overview
-    - Class
-    - Method
-    - Variable
+  - [Javadoc Format](/RohanNagar/thunder/wiki/Javadoc-Guidelines)
   - Releasing
     - [Performing a Release](/RohanNagar/thunder/wiki/Performing-a-Release)
