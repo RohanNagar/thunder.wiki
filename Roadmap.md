@@ -2,7 +2,7 @@
 - [x] Merge Travis and Gitlab CI
 - [x] Clean up integration tests, add more integration test runs
 - [x] Create documentation page
-- [ ] Define a good format for all Javadoc
+- [x] Define a good format for all Javadoc
 - [ ] Clean up code. Javadoc, code quality, scripts, tests, etc
 - [ ] Clean up docs and add more docs where necessary
 - [ ] Allow for disabling of password header check
