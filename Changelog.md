@@ -4,6 +4,7 @@
 ### ✴️ Changed
 * When updating a user (`PUT /users`), email verification information can no longer be overwritten. Existing verification status will remain the same, or if the email has been updated, the verification status will be reset.
 * _**(docs)**_ Moved user documentation from the Github Wiki to [ReadTheDocs](https://thunder-api.readthedocs.io/en/latest/)
+* _**(docs)**_ Updated all Javadoc to match new Thunder Javadoc guidelines.
 
 ### ⚛ Fixed
 * _**(docs)**_ Javadoc for generated Dagger source files is no longer generated
@@ -14,21 +15,23 @@
 * Run all CI tasks on Travis, and run multiple integration tests in CI
 
 ### Dependency Upgrades
-* `aws-java-sdk` 1.11.385 -> 1.11.419
-* `dropwizard` 1.3.5 -> 1.3.6
+* `aws-java-sdk` 1.11.385 -> 1.11.423
+* `checkstyle` 8.12 -> 8.13
+* `dropwizard` 1.3.5 -> 1.3.7
 * `jackson-api` 2.9.6 -> 2.9.7
 * `jacoco-maven-plugin` 0.8.1 -> 0.8.2
 * `junit-jupiter` 5.2.0 -> 5.3.1
 * `junit-platform` 1.2.0 -> 1.3.1
 * `maven-shade-plugin` 3.1.1 -> 3.2.0
-* `mockito` 2.21.0 -> 2.22.0
+* `mockito` 2.21.0 -> 2.23.0
 * `nexus-staging-maven-plugin` 1.6.7 -> 1.6.8
 * _Python (Documentation) Dependencies:_
   * _`sphinx` 1.7.7 -> 1.8.1_
 * _Node.js (DevOps) Dependencies:_
-  * _`aws-sdk` 2.291.0 -> 2.325.0_
+  * _`aws-sdk` 2.291.0 -> 2.329.0_
   * _`eslint` 5.3.0 -> 5.6.1_
   * _`eslint-config-google` 0.9.1 -> 0.10.0_
+  * _`thunder-client` 0.3.0 -> 0.4.0_
 
 ## v2.0.0
 ### ✳️ Added
@@ -125,11 +128,11 @@
 * `maven-shade-plugin` 2.3 -> 3.1.1
 * `maven-surefire-plugin` 2.21.0 -> 2.22.0
 * `mockito` 2.18.0 -> 2.21.0
-* `thunder-client` 0.1.0 -> 0.2.0
 * _Node.js (DevOps) Dependencies:_
   * _`async` 2.6.0 -> 2.6.1_
   * _`aws-sdk` 2.238.1 -> 2.291.0_
   * _`eslint` 4.19.1 -> 5.3.0_
+  * _`thunder-client` 0.1.0 -> 0.2.0_
 
 ## v1.2.0
 
