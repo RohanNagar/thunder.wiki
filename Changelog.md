@@ -1,18 +1,19 @@
 ## v2.1.0 [Upcoming]
 ### ✳️ Added
+* New endpoint to reset a user's verification status (`POST /verify/reset`).
 
 ### ✴️ Changed
 * When updating a user (`PUT /users`), email verification information can no longer be overwritten. Existing verification status will remain the same, or if the email has been updated, the verification status will be reset.
-* _**(docs)**_ Moved user documentation from the Github Wiki to [ReadTheDocs](https://thunder-api.readthedocs.io/en/latest/)
+* _**(docs)**_ Moved user documentation from the Github Wiki to [ReadTheDocs](https://thunder-api.readthedocs.io/en/latest/).
 * _**(docs)**_ Updated all Javadoc to match new Thunder Javadoc guidelines.
 
 ### ⚛ Fixed
-* _**(docs)**_ Javadoc for generated Dagger source files is no longer generated
+* _**(docs)**_ Javadoc for generated Dagger source files is no longer generated.
 
 ### ☕ Client
 
 ### ➡️ DevOps
-* Run all CI tasks on Travis, and run multiple integration tests in CI
+* Run all CI tasks on Travis, and run multiple integration tests in CI.
 
 ### Dependency Upgrades
 * `aws-java-sdk` 1.11.385 -> 1.11.423
