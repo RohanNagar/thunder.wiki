@@ -7,9 +7,9 @@
 - [ ] Clean up docs and add more docs where necessary
 - [ ] Allow for disabling of password header check
 - [ ] Enable server-side hashing
-- [ ] Endpoint: reset verification status
+- [x] Endpoint: reset verification status
   - [ ] Java client changes
-  - [ ] Javascript client changes
+  - [x] Javascript client changes
 
 
 ## v2.2.0
