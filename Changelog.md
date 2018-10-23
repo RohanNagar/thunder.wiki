@@ -16,8 +16,9 @@
 * Run all CI tasks on Travis, and run multiple integration tests in CI.
 
 ### Dependency Upgrades
-* `aws-java-sdk` 1.11.385 -> 1.11.428
-* `checkstyle` 8.12 -> 8.13
+* `aws-java-sdk` 1.11.385 -> 1.11.433
+* `checkstyle` 8.12 -> 8.14
+* `dagger` 2.17 -> 2.18
 * `dropwizard` 1.3.5 -> 1.3.7
 * `jackson-api` 2.9.6 -> 2.9.7
 * `jacoco-maven-plugin` 0.8.1 -> 0.8.2
@@ -30,7 +31,7 @@
 * _Python (Documentation) Dependencies:_
   * _`sphinx` 1.7.7 -> 1.8.1_
 * _Node.js (DevOps) Dependencies:_
-  * _`aws-sdk` 2.291.0 -> 2.334.0_
+  * _`aws-sdk` 2.291.0 -> 2.339.0_
   * _`eslint` 5.3.0 -> 5.7.0_
   * _`eslint-config-google` 0.9.1 -> 0.11.0_
   * _`thunder-client` 0.3.0 -> 0.4.0_
