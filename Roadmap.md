@@ -3,13 +3,13 @@
 - [x] Clean up integration tests, add more integration test runs
 - [x] Create documentation page
 - [x] Define a good format for all Javadoc
-- [ ] Clean up code. Javadoc, code quality, scripts, tests, etc
-- [ ] Clean up docs and add more docs where necessary
 - [ ] Allow for disabling of password header check
 - [ ] Enable server-side hashing
 - [x] Endpoint: reset verification status
   - [ ] Java client changes
   - [x] Javascript client changes
+- [ ] Clean up code. Javadoc, code quality, scripts, tests, etc
+- [ ] Clean up docs and add more docs where necessary
 
 
 ## v2.2.0
