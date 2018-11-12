@@ -1,6 +1,13 @@
 ## v2.1.0 [Upcoming]
 ### ✳️ Added
 * New endpoint to reset a user's verification status (`POST /verify/reset`).
+* Server-side hashing is now available. In the `passwordHash` configuration, set `serverSideHash` to `true` in order to enable it. Server-side hashing will use the algorithm defined in the `algorithm` option. By default, the algorithm is `simple`, which does not actually perform a hash.
+
+  ```yaml
+  passwordHash:
+    algorithm: [simple|md5|bcrypt]
+    serverSideHash: true
+  ```
 
 ### ✴️ Changed
 * When updating a user (`PUT /users`), email verification information can no longer be overwritten. Existing verification status will remain the same, or if the email has been updated, the verification status will be reset.
