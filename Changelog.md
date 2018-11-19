@@ -1,7 +1,7 @@
 ## v2.1.0 [Upcoming]
 ### ✳️ Added
 * New endpoint to reset a user's verification status (`POST /verify/reset`).
-* Server-side hashing is now available. In the `passwordHash` configuration, set `serverSideHash` to `true` in order to enable it. Server-side hashing will use the algorithm defined in the `algorithm` option. By default, the algorithm is `simple`, which does not actually perform a hash.
+* Server-side hashing is now available. In the new `passwordHash` configuration, set `serverSideHash` to `true` in order to enable it. Server-side hashing will use the algorithm defined in the `algorithm` option. By default, the algorithm is `simple`, which does not actually perform a hash.
 
   ```yaml
   passwordHash:
