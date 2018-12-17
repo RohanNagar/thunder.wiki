@@ -1,12 +1,13 @@
 ## v2.1.0 [Upcoming]
 ### ✳️ Added
 * New endpoint to reset a user's verification status (`POST /verify/reset`).
-* Server-side hashing is now available. In the new `passwordHash` configuration, set `serverSideHash` to `true` in order to enable it. Server-side hashing will use the algorithm defined in the `algorithm` option. By default, the algorithm is `simple`, which does not actually perform a hash.
+* Server-side hashing is now available. In the new `passwordHash` configuration, set `serverSideHash` to `true` in order to enable it. Server-side hashing will use the algorithm defined in the `algorithm` option. By default, the algorithm is `simple`, which does not actually perform a hash. You can also disable the header check for passwords. By default, most endpoints will require the `password` header to be set to the user's password. To disable this, set `headerCheck` to `false`.
 
   ```yaml
   passwordHash:
     algorithm: [simple|md5|bcrypt]
     serverSideHash: true
+    headerCheck: true
   ```
 
 ### ✴️ Changed
@@ -21,13 +22,14 @@
 
 ### ➡️ DevOps
 * Run all CI tasks on Travis, and run multiple integration tests in CI.
+* Update GitHub Issue templates to set default labels and assignees.
 
 ### Dependency Upgrades
-* `aws-java-sdk` 1.11.385 -> 1.11.466
+* `aws-java-sdk` 1.11.385 -> 1.11.470
 * `checkstyle` 8.12 -> 8.15
 * `dagger` 2.17 -> 2.19
 * `dropwizard` 1.3.5 -> 1.3.7
-* `jackson-api` 2.9.6 -> 2.9.7
+* `jackson-api` 2.9.6 -> 2.9.8
 * `jacoco-maven-plugin` 0.8.1 -> 0.8.2
 * `junit-jupiter` 5.2.0 -> 5.3.2
 * `junit-platform` 1.2.0 -> 1.3.2
@@ -39,7 +41,7 @@
 * _Python (Documentation) Dependencies:_
   * _`sphinx` 1.7.7 -> 1.8.2_
 * _Node.js (DevOps) Dependencies:_
-  * _`aws-sdk` 2.291.0 -> 2.373.0_
+  * _`aws-sdk` 2.291.0 -> 2.377.0_
   * _`eslint` 5.3.0 -> 5.10.0_
   * _`eslint-config-google` 0.9.1 -> 0.11.0_
   * _`thunder-client` 0.3.0 -> 0.4.0_
