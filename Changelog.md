@@ -25,9 +25,9 @@
 * Update GitHub Issue templates to set default labels and assignees.
 
 ### Dependency Upgrades
-* `aws-java-sdk` 1.11.385 -> 1.11.470
+* `aws-java-sdk` 1.11.385 -> 1.11.475
 * `checkstyle` 8.12 -> 8.15
-* `dagger` 2.17 -> 2.19
+* `dagger` 2.17 -> 2.20
 * `dropwizard` 1.3.5 -> 1.3.7
 * `jackson-api` 2.9.6 -> 2.9.8
 * `jacoco-maven-plugin` 0.8.1 -> 0.8.2
@@ -41,10 +41,10 @@
 * _Python (Documentation) Dependencies:_
   * _`sphinx` 1.7.7 -> 1.8.2_
 * _Node.js (DevOps) Dependencies:_
-  * _`aws-sdk` 2.291.0 -> 2.377.0_
-  * _`eslint` 5.3.0 -> 5.10.0_
+  * _`aws-sdk` 2.291.0 -> 2.382.0_
+  * _`eslint` 5.3.0 -> 5.11.0_
   * _`eslint-config-google` 0.9.1 -> 0.11.0_
-  * _`thunder-client` 0.3.0 -> 0.4.0_
+  * _`thunder-client` 0.3.0 -> 0.4.1_
 
 ## v2.0.0
 ### ✳️ Added
