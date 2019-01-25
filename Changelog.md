@@ -19,6 +19,7 @@
 * _**(docs)**_ Javadoc for generated Dagger source files is no longer generated.
 
 ### ☕ Client
+* Support for the new `/verify/reset` endpoint.
 
 ### ➡️ DevOps
 * Run all CI tasks on Travis, and run multiple integration tests in CI.
