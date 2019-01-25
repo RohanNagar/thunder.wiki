@@ -3,7 +3,7 @@
 Run the following command to create a tagged release using the [Maven Release Plugin](https://maven.apache.org/guides/mini/guide-releasing.html).
 
 ```bash
-$ mvn release:prepare release:perform
+$ mvn release:prepare release:perform -Dgoals=deploy
 ```
 
 A prompt will appear to enter the release version numbers. Enter the same number, following semantic versioning (major.minor.patch), for each module. The release should be prepared and the plugin will push twice to this repository.
