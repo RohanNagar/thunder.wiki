@@ -9,7 +9,7 @@
 
 ### ➡️ DevOps
 
-### Dependency Upgrades
+### Notable Dependency Upgrades
 
 
 ## v2.1.0
