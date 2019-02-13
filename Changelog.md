@@ -10,7 +10,7 @@
 ### ➡️ DevOps
 
 ### Notable Dependency Upgrades
-
+* AWS Java SDK upgraded from `1.11.x` to `2.x`
 
 ## v2.1.0
 ### ✳️ Added
