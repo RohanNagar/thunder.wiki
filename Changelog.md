@@ -11,6 +11,7 @@
 
 ### Notable Dependency Upgrades
 * AWS Java SDK upgraded from `1.11.x` to `2.x`
+* `async` in `/scripts` upgraded from `2.6.2` to `3.x`
 
 ## v2.1.0
 ### ✳️ Added
