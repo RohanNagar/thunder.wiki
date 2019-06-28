@@ -1,11 +1,13 @@
 ## v2.2.0 [Upcoming]
 ### ✳️ Added
+* OpenAPI (Swagger) specifications are now available at `/openapi.yaml` and `/openapi.json`.
 
 ### ✴️ Changed
 
 ### ⚛ Fixed
 
 ### ☕ Client
+* The endpoint used to build `ThunderClient` is no longer required to end in `/`.
 
 ### ➡️ DevOps
 
