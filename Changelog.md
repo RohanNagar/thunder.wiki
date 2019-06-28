@@ -10,6 +10,7 @@
 * The endpoint used to build `ThunderClient` is no longer required to end in `/`.
 
 ### ➡️ DevOps
+* Migrated the CI build from `travis-ci.org` to `travis-ci.com`
 
 ### Notable Dependency Upgrades
 * AWS Java SDK upgraded from `1.11.x` to `2.x`
