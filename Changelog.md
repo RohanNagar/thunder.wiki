@@ -1,6 +1,7 @@
 ## v2.2.0 [Upcoming]
 ### ✳️ Added
 * OpenAPI (Swagger) specifications are now available at `/openapi.yaml` and `/openapi.json`.
+* Swagger UI is available at `/swagger`
 
 ### ✴️ Changed
 
