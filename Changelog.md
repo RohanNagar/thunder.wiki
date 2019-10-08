@@ -12,6 +12,7 @@
 
 ### ➡️ DevOps
 * Migrated the CI build from `travis-ci.org` to `travis-ci.com`.
+* Added GitHub Action to automatically check for updates to the Bootstrap CSS version.
 
 ### Notable Dependency Upgrades
 * AWS Java SDK upgraded from `1.11.x` to `2.x`
