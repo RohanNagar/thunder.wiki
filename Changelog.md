@@ -2,6 +2,7 @@
 ### ✳️ Added
 * OpenAPI (Swagger) specifications are now available at `/openapi.yaml` and `/openapi.json`.
 * Swagger UI is available at `/swagger`
+* New configuration option: Allow common password mistakes
 
 ### ✴️ Changed
 
@@ -13,6 +14,7 @@
 ### ➡️ DevOps
 * Migrated the CI build from `travis-ci.org` to `travis-ci.com`.
 * Added GitHub Action to automatically check for updates to the Bootstrap CSS version.
+* Added Github Action to automatically approve pull requests from Dependabot.
 
 ### Notable Dependency Upgrades
 * AWS Java SDK upgraded from `1.11.x` to `2.x`
