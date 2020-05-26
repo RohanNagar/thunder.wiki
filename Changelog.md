@@ -7,6 +7,7 @@
 * Added MongoDB database provider
 
 ### ✴️ Changed
+* Required `type` option on the `database` configuration
 
 ### ⚛ Fixed
 * A potential bug that would cause all of a user's data to be lost when updating a user's email address has been addressed.
