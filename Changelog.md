@@ -1,12 +1,15 @@
-## v2.2.0 [Upcoming]
+## v3.0.0 [Upcoming]
 ### ✳️ Added
 * OpenAPI (Swagger) specifications are now available at `/openapi.yaml` and `/openapi.json`.
 * Swagger UI is available at `/swagger`
 * New configuration option: Allow common password mistakes
+* Ability to use different database providers
+* Added MongoDB database provider
 
 ### ✴️ Changed
 
 ### ⚛ Fixed
+* A potential bug that would cause all of a user's data to be lost when updating a user's email address has been addressed.
 
 ### ☕ Client
 * The endpoint used to build `ThunderClient` is no longer required to end in `/`.
