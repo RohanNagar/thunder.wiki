@@ -8,6 +8,26 @@
 
 ### ✴️ Changed
 * Required `type` option on the `database` configuration
+* Additional `User` properties are no longer contained in a JSON object. They should be included directly in the `User` object:
+
+```yaml
+{
+  "email" : {
+    "address" : "test@test.com",
+    "verified" : true,
+    "verificationToken" : "hashToken"
+  },
+  "password" : "12345",
+  "customBoolean" : true,
+  "customDouble" : 1.2,
+  "customInt" : 1,
+  "customList" : ["hello", "world"],
+  "customMap" : {
+    "key" : "value"
+  },
+  "customString" : "value"
+}
+```
 
 ### ⚛ Fixed
 * A potential bug that would cause all of a user's data to be lost when updating a user's email address has been addressed.
