@@ -34,9 +34,11 @@
 
 ### ☕ Client
 * The endpoint used to build `ThunderClient` is no longer required to end in `/`.
+* All methods in `ThunderClient` now return a `CompletableFuture<User>` instead of a retrofit `Call<User>`.
 
 ### ➡️ DevOps
-* Migrated the CI build from `travis-ci.org` to `travis-ci.com`.
+* Migrated the CI build from `Travis CI` to `GitHub Actions CI`.
+* Migrated Dependabot updates from `dependabot.com` to Github-Native.
 * Added GitHub Action to automatically check for updates to the Bootstrap CSS version.
 * Added Github Action to automatically approve pull requests from Dependabot.
 
