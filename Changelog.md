@@ -5,6 +5,8 @@
 * New configuration option: Allow common password mistakes
 * Ability to use different database providers
 * Added MongoDB database provider
+* Added Healthcheck for email providers
+* Added more metrics for better observability
 
 ### ✴️ Changed
 * Required `type` option on the `database` configuration
