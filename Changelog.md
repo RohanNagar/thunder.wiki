@@ -1,15 +1,18 @@
 ## v3.0.0 [Upcoming]
 ### ✳️ Added
-* OpenAPI (Swagger) specifications are now available at `/openapi.yaml` and `/openapi.json`.
+* OpenAPI (Swagger) specifications are now available at `/openapi.yaml` and `/openapi.json`
 * Swagger UI is available at `/swagger`
 * New configuration option: Allow common password mistakes
 * Ability to use different database providers
 * Added MongoDB database provider
 * Added Healthcheck for email providers
 * Added more metrics for better observability
+* New password hashing algorithm: `sha256`
+* DynamoDB table will be created on application startup if it does not exist
 
 ### ✴️ Changed
 * Required `type` option on the `database` configuration
+* The `md5` password hashing algorithm is no longer available. You should use `sha256` instead
 * Additional `User` properties are no longer contained in a JSON object. They should be included directly in the `User` object:
 
 ```yaml
