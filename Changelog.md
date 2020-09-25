@@ -13,9 +13,16 @@
 ### ✴️ Changed
 * Required `type` option on the `database` configuration
 * The `md5` password hashing algorithm is no longer available. You should use `sha256` instead
-* Additional `User` properties are no longer contained in a JSON object. They should be included directly in the `User` object:
+* Email verification is now disabled by default. There is a new `type` option in the configuration to specify your email provider:
 
 ```yaml
+email:
+  type: [none|ses]
+```
+
+* Additional `User` properties are no longer contained in a JSON object. They should be included directly in the `User` object:
+
+```json
 {
   "email" : {
     "address" : "test@test.com",
