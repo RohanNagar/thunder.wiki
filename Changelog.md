@@ -9,6 +9,7 @@
 * Added more metrics for better observability
 * New password hashing algorithm: `sha256`
 * DynamoDB table will be created on application startup if it does not exist
+* A Helm chart is available for deploying Thunder to a Kubernetes cluster
 
 ### ✴️ Changed
 * Required `type` option on the `database` configuration
