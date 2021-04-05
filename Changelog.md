@@ -1,3 +1,7 @@
+## v3.1.0 [Upcoming]
+
+
+
 ## v3.0.0 [Upcoming]
 ### ✳️ Added
 * OpenAPI (Swagger) specifications are now available at `/openapi.yaml` and `/openapi.json`
@@ -12,8 +16,21 @@
 * A Helm chart is available for deploying Thunder to a Kubernetes cluster
 
 ### ✴️ Changed
-* Required `type` option on the `database` configuration
-* The `md5` password hashing algorithm is no longer available. You should use `sha256` instead
+* Required `type` option on the `database` configuration.
+* The `md5` password hashing algorithm is no longer available. You should use `sha256` instead.
+* Property validation configuration has changed, and allows for more flexible validation. See the docs for more details:
+
+```yaml
+properties:
+  allowSubset: [true|false]
+  allowSuperset: [true|false]
+  allowed:
+    - name:
+      type:
+    - name:
+      type:
+```
+
 * Email verification is now disabled by default. There is a new `type` option in the configuration to specify your email provider:
 
 ```yaml
