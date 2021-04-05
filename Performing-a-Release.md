@@ -10,6 +10,14 @@ A prompt will appear to enter the release version numbers. Enter the same number
 
 _Note: If you use SSH, then when pushing to Github the plugin will ask for the passphrase for the SSH token associated with your Github account._
 
-When the tag is pushed, Travis will run builds that publish the jar file to Github Releases and a new Docker image to Docker Hub.
+When the tag is pushed, GitHub Actions will run builds that publish the jar file to Github Releases and a new Docker image to Docker Hub.
+
+Then, locally, check out the created tag and run:
+
+```bash
+$ mvn deploy -P release-sign-artifacts
+```
+
+This will deploy and release the artifacts to Maven Central.
 
 After the artifacts are pushed to Github Releases, update the release with the release notes.
