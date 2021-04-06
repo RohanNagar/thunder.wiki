@@ -1,5 +1,4 @@
 - [Home](/RohanNagar/thunder/wiki)
-- [Changelog](/RohanNagar/thunder/wiki/Changelog)
 - Architecture & Infrastructure
   - [Roadmap](/RohanNagar/thunder/wiki/Roadmap)
   - [Technology Stack](/RohanNagar/thunder/wiki/Technology-Stack)
